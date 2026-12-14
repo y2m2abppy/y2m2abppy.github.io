@@ -1,0 +1,1000 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>伊甸园天堂官网_伊甸园天堂度假庄园_伊甸园天堂自然秘境</title>
+<meta name="description" content="伊甸园天堂官网，呈现伊甸园天堂度假庄园的自然秘境、四季景致、康养体验与会员服务，开启属于你的伊甸园天堂慢生活之旅。">
+<meta name="keywords" content="伊甸园天堂官网,伊甸园天堂度假庄园,伊甸园天堂自然秘境">
+<meta name="author" content="伊甸园天堂">
+<meta name="theme-color" content="#1f6f5c">
+<link rel="canonical" href="https://www.edenparadise.example.com/">
+<meta property="og:title" content="伊甸园天堂官网_伊甸园天堂度假庄园_伊甸园天堂自然秘境">
+<meta property="og:description" content="伊甸园天堂官网，山湖之间的自然秘境度假庄园，四季景致、康养体验与会员服务一站呈现。">
+<meta property="og:type" content="website">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Brand",
+  "name": "伊甸园天堂",
+  "url": "https://www.edenparadise.example.com/",
+  "description": "伊甸园天堂是一处以山湖自然秘境为核心的度假庄园品牌，提供四季景致、康养体验与会员服务。",
+  "slogan": "把日子过成一处秘境",
+  "foundingDate": "2014-05-18",
+  "areaServed": "中国",
+  "sameAs": [
+    "https://www.edenparadise.example.com/about",
+    "https://www.edenparadise.example.com/contact"
+  ]
+}
+</script>
+<style>
+  :root{
+    --brand:#1f6f5c;
+    --brand-dark:#14493d;
+    --brand-light:#3f9b83;
+    --accent:#d9a13b;
+    --accent-soft:#f3e2c0;
+    --ink:#1c2b28;
+    --ink-soft:#4a5f5a;
+    --bg:#f4f8f6;
+    --bg-alt:#e8f1ed;
+    --card:#ffffff;
+    --line:rgba(31,111,92,.16);
+    --radius:16px;
+    --shadow:0 10px 30px rgba(20,73,61,.10);
+    --shadow-hover:0 18px 46px rgba(20,73,61,.20);
+  }
+  *{box-sizing:border-box;margin:0;padding:0}
+  html{scroll-behavior:smooth;scroll-padding-top:76px}
+  body{
+    font-family:"PingFang SC","Hiragino Sans GB","Microsoft YaHei",system-ui,-apple-system,sans-serif;
+    background:var(--bg);color:var(--ink);line-height:1.8;font-size:16px;
+  }
+  img{max-width:100%;height:auto;display:block}
+  a{color:var(--brand);text-decoration:none}
+  a:hover{color:var(--accent)}
+  a:focus-visible,button:focus-visible{outline:3px solid var(--accent);outline-offset:3px;border-radius:6px}
+  .wrap{width:min(1160px,92vw);margin:0 auto}
+  .sr-only{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
+
+  /* ---------- 顶部导航 ---------- */
+  header.site-header{
+    position:sticky;top:0;z-index:50;background:rgba(244,248,246,.92);
+    backdrop-filter:blur(12px);border-bottom:1px solid var(--line);
+  }
+  .nav-bar{display:flex;align-items:center;justify-content:space-between;gap:1rem;padding:.8rem 0}
+  .logo{display:flex;align-items:center;gap:.55rem;font-size:1.25rem;font-weight:800;letter-spacing:.04em;color:var(--brand-dark)}
+  .logo:hover{color:var(--brand-dark)}
+  .logo .mark{
+    width:36px;height:36px;border-radius:50%;flex:0 0 auto;
+    background:radial-gradient(circle at 30% 30%,var(--brand-light),var(--brand-dark));
+    display:grid;place-items:center;color:#fff;font-size:.9rem;font-weight:700;
+  }
+  nav.primary ul{display:flex;list-style:none;gap:.35rem;flex-wrap:wrap}
+  nav.primary a{
+    display:block;padding:.5rem .85rem;border-radius:999px;font-size:.95rem;color:var(--ink-soft);
+    transition:background .25s,color .25s;
+  }
+  nav.primary a:hover,nav.primary a.active{background:var(--bg-alt);color:var(--brand-dark);font-weight:600}
+  .nav-tools{display:flex;align-items:center;gap:.5rem}
+  .icon-btn{
+    border:1px solid var(--line);background:var(--card);color:var(--brand-dark);
+    border-radius:999px;padding:.45rem .95rem;font-size:.9rem;cursor:pointer;
+    transition:transform .2s,box-shadow .2s,background .2s;
+  }
+  .icon-btn:hover{background:var(--bg-alt);transform:translateY(-1px);box-shadow:var(--shadow)}
+  .hamburger{display:none;width:42px;height:42px;border-radius:12px;border:1px solid var(--line);background:var(--card);cursor:pointer;position:relative}
+  .hamburger span{position:absolute;left:11px;right:11px;height:2px;background:var(--brand-dark);border-radius:2px;transition:.3s}
+  .hamburger span:nth-child(1){top:14px}
+  .hamburger span:nth-child(2){top:20px}
+  .hamburger span:nth-child(3){top:26px}
+  .hamburger[aria-expanded="true"] span:nth-child(1){top:20px;transform:rotate(45deg)}
+  .hamburger[aria-expanded="true"] span:nth-child(2){opacity:0}
+  .hamburger[aria-expanded="true"] span:nth-child(3){top:20px;transform:rotate(-45deg)}
+
+  /* ---------- 首屏 ---------- */
+  .hero{
+    position:relative;overflow:hidden;color:#fff;
+    background:linear-gradient(120deg,rgba(20,73,61,.92) 0%,rgba(31,111,92,.78) 55%,rgba(63,155,131,.55) 100%),
+      url("https://images.unsplash.com/photo-1470071459604-3b5ec3a7fe05?auto=format&fit=crop&w=1600&q=70") center/cover no-repeat;
+    padding:clamp(3.4rem,9vw,6.4rem) 0 clamp(3rem,7vw,5rem);
+  }
+  .hero::after{
+    content:"";position:absolute;inset:auto -10% -60% -10%;height:70%;
+    background:radial-gradient(ellipse at center,rgba(217,161,59,.20),transparent 70%);pointer-events:none;
+  }
+  .hero-inner{position:relative;z-index:1;display:grid;gap:2rem;grid-template-columns:1.15fr .85fr;align-items:center}
+  .hero h1{font-size:clamp(1.8rem,4.4vw,3rem);line-height:1.28;letter-spacing:.02em;margin-bottom:1rem}
+  .hero h1 em{font-style:normal;color:var(--accent-soft)}
+  .hero p.lead{font-size:clamp(1rem,1.6vw,1.12rem);color:rgba(255,255,255,.92);max-width:34em}
+  .hero-tags{display:flex;gap:.5rem;flex-wrap:wrap;margin:1.3rem 0 1.6rem}
+  .hero-tags span{
+    font-size:.85rem;padding:.28rem .8rem;border-radius:999px;
+    background:rgba(255,255,255,.14);border:1px solid rgba(255,255,255,.3);
+  }
+  .hero-cta{display:flex;gap:.8rem;flex-wrap:wrap}
+  .btn{
+    display:inline-flex;align-items:center;gap:.45rem;border-radius:999px;padding:.72rem 1.5rem;
+    font-size:.95rem;font-weight:600;cursor:pointer;border:1px solid transparent;
+    transition:transform .22s,box-shadow .22s,background .22s,color .22s;
+  }
+  .btn-primary{background:var(--accent);color:#241a05}
+  .btn-primary:hover{background:#eab453;color:#241a05;transform:translateY(-2px);box-shadow:0 12px 26px rgba(217,161,59,.38)}
+  .btn-ghost{background:rgba(255,255,255,.10);color:#fff;border-color:rgba(255,255,255,.45)}
+  .btn-ghost:hover{background:rgba(255,255,255,.22);color:#fff;transform:translateY(-2px)}
+  .hero-card{
+    background:rgba(255,255,255,.12);border:1px solid rgba(255,255,255,.32);border-radius:22px;
+    padding:1.4rem 1.5rem;backdrop-filter:blur(6px);
+  }
+  .hero-card h2{font-size:1.05rem;margin-bottom:.9rem;color:var(--accent-soft);letter-spacing:.06em}
+  .hero-card dl{display:grid;grid-template-columns:auto 1fr;gap:.55rem 1rem;font-size:.94rem}
+  .hero-card dt{color:rgba(255,255,255,.72)}
+  .hero-card dd{font-weight:600}
+  .hero-card .mini-stat{display:flex;gap:1.4rem;margin-top:1.1rem;padding-top:1rem;border-top:1px solid rgba(255,255,255,.25)}
+  .hero-card .mini-stat b{font-size:1.4rem;color:var(--accent-soft);display:block;line-height:1.2}
+  .hero-card .mini-stat small{font-size:.78rem;color:rgba(255,255,255,.78)}
+
+  /* ---------- 通用板块 ---------- */
+  section{padding:clamp(2.6rem,6vw,4.4rem) 0}
+  .section-head{max-width:760px;margin-bottom:2rem}
+  .eyebrow{
+    display:inline-block;font-size:.78rem;letter-spacing:.24em;color:var(--brand);
+    background:var(--bg-alt);padding:.3rem .85rem;border-radius:999px;margin-bottom:.9rem;font-weight:700;
+  }
+  h2.sec-title{font-size:clamp(1.45rem,3vw,2.05rem);color:var(--brand-dark);line-height:1.35;margin-bottom:.7rem}
+  .sec-desc{color:var(--ink-soft);font-size:1rem}
+  .alt-bg{background:var(--bg-alt)}
+
+  /* 关于 */
+  .about-grid{display:grid;grid-template-columns:1fr 1fr;gap:2.2rem;align-items:center}
+  .about-figure{position:relative;border-radius:22px;overflow:hidden;box-shadow:var(--shadow)}
+  .about-figure img{aspect-ratio:4/3;object-fit:cover;width:100%;transition:transform .6s}
+  .about-figure:hover img{transform:scale(1.05)}
+  .about-figure figcaption{
+    position:absolute;left:0;right:0;bottom:0;padding:1rem 1.2rem;color:#fff;font-size:.9rem;
+    background:linear-gradient(to top,rgba(20,73,61,.92),transparent);
+  }
+  .about-text p{margin-bottom:1rem;color:var(--ink-soft)}
+  .about-text p strong{color:var(--brand-dark)}
+  .facts{display:grid;grid-template-columns:repeat(2,1fr);gap:.9rem;margin-top:1.4rem}
+  .fact{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:.85rem 1rem}
+  .fact b{display:block;font-size:1.3rem;color:var(--brand);line-height:1.3}
+  .fact span{font-size:.85rem;color:var(--ink-soft)}
+
+  /* 四季卡片 */
+  .grid-cards{display:grid;grid-template-columns:repeat(4,1fr);gap:1.2rem}
+  .card{
+    background:var(--card);border:1px solid var(--line);border-radius:var(--radius);overflow:hidden;
+    display:flex;flex-direction:column;transition:transform .28s,box-shadow .28s,border-color .28s;
+  }
+  .card:hover,.card:focus-within{transform:translateY(-6px);box-shadow:var(--shadow-hover);border-color:rgba(31,111,92,.34)}
+  .card img{aspect-ratio:16/11;object-fit:cover;width:100%}
+  .card .card-body{padding:1rem 1.1rem 1.2rem;display:flex;flex-direction:column;gap:.5rem;flex:1}
+  .card h3{font-size:1.06rem;color:var(--brand-dark)}
+  .card p{font-size:.9rem;color:var(--ink-soft);flex:1}
+  .chip{
+    align-self:flex-start;font-size:.74rem;letter-spacing:.08em;font-weight:700;
+    color:var(--brand-dark);background:var(--bg-alt);padding:.22rem .7rem;border-radius:999px;
+  }
+
+  /* 体验筛选 */
+  .filter-bar{display:flex;flex-wrap:wrap;gap:.55rem;margin-bottom:1.6rem}
+  .filter-bar button{
+    border:1px solid var(--line);background:var(--card);color:var(--ink-soft);
+    border-radius:999px;padding:.42rem 1.05rem;font-size:.88rem;cursor:pointer;transition:.22s;
+  }
+  .filter-bar button:hover{background:var(--bg-alt);color:var(--brand-dark)}
+  .filter-bar button[aria-pressed="true"]{background:var(--brand);border-color:var(--brand);color:#fff;font-weight:600}
+  .exp-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:1.2rem}
+  .exp-item{
+    background:var(--card);border:1px solid var(--line);border-radius:var(--radius);padding:1.3rem 1.4rem;
+    transition:transform .26s,box-shadow .26s,opacity .26s;
+  }
+  .exp-item:hover{transform:translateY(-5px);box-shadow:var(--shadow-hover)}
+  .exp-item .num{font-size:.8rem;font-weight:800;color:var(--accent);letter-spacing:.16em}
+  .exp-item h3{margin:.35rem 0 .5rem;font-size:1.06rem;color:var(--brand-dark)}
+  .exp-item p{font-size:.9rem;color:var(--ink-soft)}
+  .exp-item.hide{display:none}
+  .filter-empty{margin-top:1rem;font-size:.92rem;color:var(--ink-soft)}
+
+  /* 会员 */
+  .member-panel{
+    display:grid;grid-template-columns:1.05fr .95fr;gap:2rem;align-items:center;
+    background:linear-gradient(135deg,#14493d,#1f6f5c 62%,#2f8b74);color:#fff;
+    border-radius:24px;padding:clamp(1.6rem,4vw,2.8rem);box-shadow:var(--shadow);
+  }
+  .member-panel h2{font-size:clamp(1.4rem,2.8vw,1.9rem);margin-bottom:.8rem;color:#fff}
+  .member-panel p{color:rgba(255,255,255,.86);margin-bottom:1rem}
+  .member-list{list-style:none;display:grid;gap:.6rem;margin:1.1rem 0 1.4rem}
+  .member-list li{display:flex;gap:.6rem;align-items:flex-start;font-size:.94rem;color:rgba(255,255,255,.94)}
+  .member-list li::before{content:"◆";color:var(--accent);font-size:.7rem;line-height:1.9}
+  .member-cta{display:flex;gap:.8rem;flex-wrap:wrap}
+  .member-visual img{border-radius:18px;aspect-ratio:5/4;object-fit:cover;width:100%;box-shadow:0 16px 40px rgba(0,0,0,.28)}
+
+  /* 动态/资讯 */
+  .news-grid{display:grid;grid-template-columns:1.25fr 1fr 1fr;gap:1.2rem}
+  .news-main{position:relative;border-radius:var(--radius);overflow:hidden;box-shadow:var(--shadow)}
+  .news-main img{aspect-ratio:16/10;object-fit:cover;width:100%;transition:transform .6s}
+  .news-main:hover img{transform:scale(1.04)}
+  .news-main figcaption{
+    position:absolute;inset:auto 0 0 0;padding:1.4rem;color:#fff;
+    background:linear-gradient(to top,rgba(20,73,61,.94),rgba(20,73,61,.15));
+  }
+  .news-main figcaption h3{font-size:1.15rem;margin-bottom:.35rem}
+  .news-main figcaption time{font-size:.8rem;color:rgba(255,255,255,.8)}
+  .news-item{
+    background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+    padding:1.2rem 1.3rem;display:flex;flex-direction:column;gap:.5rem;transition:.26s;
+  }
+  .news-item:hover{transform:translateY(-5px);box-shadow:var(--shadow-hover)}
+  .news-item time{font-size:.8rem;color:var(--brand);font-weight:700;letter-spacing:.06em}
+  .news-item h3{font-size:1rem;color:var(--brand-dark);line-height:1.5}
+  .news-item p{font-size:.88rem;color:var(--ink-soft)}
+  .read-link{font-size:.86rem;font-weight:600;margin-top:auto}
+
+  /* 评价 */
+  .review-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:1.2rem}
+  .review{
+    background:var(--card);border:1px solid var(--line);border-radius:var(--radius);padding:1.3rem 1.4rem;
+    display:flex;flex-direction:column;gap:.7rem;
+  }
+  .review .stars{color:var(--accent);letter-spacing:.12em;font-size:.95rem}
+  .review blockquote{font-size:.94rem;color:var(--ink-soft)}
+  .review .who{display:flex;align-items:center;gap:.7rem;margin-top:auto;padding-top:.7rem;border-top:1px dashed var(--line)}
+  .avatar{
+    width:40px;height:40px;border-radius:50%;flex:0 0 auto;display:grid;place-items:center;
+    background:var(--bg-alt);color:var(--brand-dark);font-weight:700;font-size:.95rem;
+  }
+  .who b{display:block;font-size:.9rem;color:var(--brand-dark)}
+  .who small{font-size:.78rem;color:var(--ink-soft)}
+  .like-row{display:flex;align-items:center;gap:.5rem;margin-top:.5rem}
+  .like-btn{
+    border:1px solid var(--line);background:var(--bg);color:var(--ink-soft);border-radius:999px;
+    padding:.3rem .8rem;font-size:.82rem;cursor:pointer;transition:.22s;
+  }
+  .like-btn:hover{background:var(--bg-alt);color:var(--brand-dark)}
+  .like-btn.liked{background:var(--brand);border-color:var(--brand);color:#fff;font-weight:600}
+  .fav-btn{
+    border:1px solid var(--line);background:var(--bg);color:var(--ink-soft);border-radius:999px;
+    padding:.3rem .8rem;font-size:.82rem;cursor:pointer;transition:.22s;
+  }
+  .fav-btn:hover{background:var(--bg-alt);color:var(--brand-dark)}
+  .fav-btn.faved{background:var(--accent-soft);border-color:var(--accent);color:#5c4410;font-weight:600}
+
+  /* FAQ */
+  .faq-list{display:grid;gap:.8rem;max-width:900px}
+  .faq-item{background:var(--card);border:1px solid var(--line);border-radius:14px;overflow:hidden}
+  .faq-q{
+    width:100%;display:flex;justify-content:space-between;align-items:center;gap:1rem;
+    background:none;border:0;cursor:pointer;text-align:left;padding:1rem 1.2rem;
+    font-size:1rem;font-weight:600;color:var(--brand-dark);font-family:inherit;
+  }
+  .faq-q:hover{background:var(--bg-alt)}
+  .faq-q .ind{flex:0 0 auto;width:22px;height:22px;border-radius:50%;background:var(--bg-alt);color:var(--brand);display:grid;place-items:center;font-size:.9rem;transition:.3s}
+  .faq-item.open .faq-q .ind{transform:rotate(45deg);background:var(--brand);color:#fff}
+  .faq-a{max-height:0;overflow:hidden;transition:max-height .35s ease;padding:0 1.2rem}
+  .faq-a p{padding:.2rem 0 1.1rem;font-size:.93rem;color:var(--ink-soft)}
+
+  /* 订阅 & 页脚 */
+  .subscribe{
+    background:var(--card);border:1px solid var(--line);border-radius:22px;padding:clamp(1.5rem,3.5vw,2.4rem);
+    display:grid;grid-template-columns:1.1fr .9fr;gap:1.6rem;align-items:center;box-shadow:var(--shadow);
+  }
+  .subscribe h2{font-size:clamp(1.3rem,2.6vw,1.75rem);color:var(--brand-dark);margin-bottom:.6rem}
+  .subscribe p{color:var(--ink-soft);font-size:.95rem}
+  .sub-form{display:flex;gap:.6rem;flex-wrap:wrap}
+  .sub-form input{
+    flex:1 1 200px;min-width:0;padding:.72rem 1rem;border:1px solid var(--line);border-radius:999px;
+    font-size:.95rem;font-family:inherit;background:var(--bg);color:var(--ink);
+  }
+  .sub-form input:focus{outline:none;border-color:var(--brand);box-shadow:0 0 0 3px rgba(31,111,92,.15)}
+  .sub-form button{flex:0 0 auto}
+  .form-msg{font-size:.86rem;margin-top:.7rem;color:var(--brand);font-weight:600;min-height:1.2em}
+  footer.site-footer{background:var(--brand-dark);color:rgba(255,255,255,.78);padding:2.6rem 0 1.4rem;margin-top:2rem}
+  .foot-grid{display:grid;grid-template-columns:1.5fr 1fr 1fr 1fr;gap:2rem;margin-bottom:2rem}
+  .foot-grid h3{color:#fff;font-size:1rem;margin-bottom:.9rem;letter-spacing:.06em}
+  .foot-grid p{font-size:.9rem;line-height:1.8}
+  .foot-grid ul{list-style:none;display:grid;gap:.5rem}
+  .foot-grid a{color:rgba(255,255,255,.78);font-size:.9rem}
+  .foot-grid a:hover{color:var(--accent-soft)}
+  .foot-logo{display:flex;align-items:center;gap:.5rem;font-weight:800;color:#fff;font-size:1.1rem;margin-bottom:.7rem}
+  .foot-logo .mark{width:32px;height:32px;border-radius:50%;background:radial-gradient(circle at 30% 30%,var(--brand-light),var(--brand));display:grid;place-items:center;font-size:.8rem;color:#fff}
+  .copyright{
+    border-top:1px solid rgba(255,255,255,.16);padding-top:1.2rem;display:flex;justify-content:space-between;
+    gap:1rem;flex-wrap:wrap;font-size:.82rem;color:rgba(255,255,255,.6);
+  }
+  .share-row{display:flex;gap:.5rem;flex-wrap:wrap;margin-top:.8rem}
+  .share-row button{
+    border:1px solid rgba(255,255,255,.3);background:transparent;color:rgba(255,255,255,.85);
+    border-radius:999px;padding:.3rem .85rem;font-size:.82rem;cursor:pointer;transition:.22s;font-family:inherit;
+  }
+  .share-row button:hover{background:rgba(255,255,255,.14);color:#fff}
+
+  /* 回到顶部 & Toast */
+  #toTop{
+    position:fixed;right:1.1rem;bottom:1.1rem;z-index:60;width:46px;height:46px;border-radius:50%;
+    border:1px solid var(--line);background:var(--card);color:var(--brand-dark);font-size:1.1rem;
+    cursor:pointer;box-shadow:var(--shadow);opacity:0;visibility:hidden;transform:translateY(10px);
+    transition:.3s;
+  }
+  #toTop.show{opacity:1;visibility:visible;transform:translateY(0)}
+  #toTop:hover{background:var(--brand);color:#fff}
+  #toast{
+    position:fixed;left:50%;bottom:2rem;transform:translate(-50%,20px);z-index:80;
+    background:var(--brand-dark);color:#fff;padding:.7rem 1.3rem;border-radius:999px;font-size:.9rem;
+    box-shadow:0 12px 32px rgba(20,73,61,.36);opacity:0;visibility:hidden;transition:.3s;max-width:88vw;text-align:center;
+  }
+  #toast.show{opacity:1;visibility:visible;transform:translate(-50%,0)}
+
+  /* ---------- 响应式 ---------- */
+  @media (max-width:1024px){
+    .hero-inner{grid-template-columns:1fr}
+    .hero-card{max-width:520px}
+    .grid-cards{grid-template-columns:repeat(2,1fr)}
+    .exp-grid{grid-template-columns:repeat(2,1fr)}
+    .news-grid{grid-template-columns:1fr 1fr}
+    .news-main{grid-column:1/-1}
+    .review-grid{grid-template-columns:1fr 1fr}
+    .foot-grid{grid-template-columns:1fr 1fr}
+    .member-panel{grid-template-columns:1fr}
+    .subscribe{grid-template-columns:1fr}
+  }
+  @media (max-width:768px){
+    html{scroll-padding-top:70px}
+    .hamburger{display:block}
+    nav.primary{
+      position:absolute;left:0;right:0;top:100%;background:var(--card);border-bottom:1px solid var(--line);
+      box-shadow:var(--shadow);max-height:0;overflow:hidden;transition:max-height .35s ease;
+    }
+    nav.primary.open{max-height:420px}
+    nav.primary ul{flex-direction:column;padding:.6rem 4vw 1rem;gap:.15rem}
+    nav.primary a{padding:.7rem .9rem;border-radius:10px}
+    .nav-tools .desk-only{display:none}
+    .about-grid{grid-template-columns:1fr;gap:1.6rem}
+    .grid-cards,.exp-grid,.news-grid,.review-grid{grid-template-columns:1fr}
+    .facts{grid-template-columns:1fr 1fr}
+    .foot-grid{grid-template-columns:1fr 1fr;gap:1.6rem}
+    .member-visual{order:-1}
+    .hero-card .mini-stat{flex-wrap:wrap}
+  }
+  @media (max-width:480px){
+    .facts{grid-template-columns:1fr}
+    .foot-grid{grid-template-columns:1fr}
+    .hero-cta .btn{width:100%;justify-content:center}
+    .copyright{flex-direction:column}
+  }
+  @media (prefers-reduced-motion:reduce){
+    *{transition:none!important;animation:none!important;scroll-behavior:auto!important}
+  }
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+
+<header class="site-header">
+  <div class="wrap nav-bar">
+    <a class="logo" href="#top" aria-label="伊甸园天堂官网首页">
+      <span class="mark" aria-hidden="true">伊</span>
+      伊甸园天堂
+    </a>
+    <nav class="primary" id="primaryNav" aria-label="主导航">
+      <ul>
+        <li><a href="#about">秘境概览</a></li>
+        <li><a href="#seasons">四季景致</a></li>
+        <li><a href="#experiences">度假体验</a></li>
+        <li><a href="#news">庄园动态</a></li>
+        <li><a href="#reviews">住客口碑</a></li>
+        <li><a href="#faq">常见问题</a></li>
+      </ul>
+    </nav>
+    <div class="nav-tools">
+      <button class="icon-btn desk-only" id="shareBtn" type="button">分享官网</button>
+      <button class="hamburger" id="menuToggle" type="button" aria-expanded="false" aria-controls="primaryNav" aria-label="展开导航菜单">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </div>
+</header>
+
+<main id="top">
+
+  <!-- 首屏 -->
+  <section class="hero" aria-labelledby="hero-title">
+    <div class="wrap hero-inner">
+      <div>
+        <h1 id="hero-title">伊甸园天堂：把日子过成一整片<em>自然秘境</em></h1>
+        <p class="lead">伊甸园天堂官网，是一处藏在山湖之间的度假庄园。四季轮转，草木自有节奏；住下来，才懂得伊甸园天堂为何让人一再来访。</p>
+        <div class="hero-tags" aria-label="品牌关键词">
+          <span>山湖秘境</span><span>四季康养</span><span>亲子友好</span><span>会员礼遇</span>
+        </div>
+        <div class="hero-cta">
+          <a class="btn btn-primary" href="#experiences">探索度假体验</a>
+          <a class="btn btn-ghost" href="#about">了解伊甸园天堂</a>
+        </div>
+      </div>
+      <aside class="hero-card" aria-label="庄园速览">
+        <h2>庄园速览</h2>
+        <dl>
+          <dt>所在地</dt><dd>云麓山南麓 · 镜湖西岸</dd>
+          <dt>占地面积</dt><dd>约 1,200 亩原生林地</dd>
+          <dt>客房数量</dt><dd>96 间山景与湖景院落</dd>
+          <dt>开放时间</dt><dd>全年无休 · 四季运营</dd>
+        </dl>
+        <div class="mini-stat">
+          <div><b>12</b><small>年自然深耕</small></div>
+          <div><b>4.9</b><small>住客综合评分</small></div>
+          <div><b>68%</b><small>年度回访率</small></div>
+        </div>
+      </aside>
+    </div>
+  </section>
+
+  <!-- 秘境概览 -->
+  <section id="about" aria-labelledby="about-title">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="eyebrow">秘境概览</span>
+        <h2 class="sec-title" id="about-title">伊甸园天堂，一处被山水温柔包裹的度假庄园</h2>
+        <p class="sec-desc">关于伊甸园天堂官网，我们更愿意把它讲成一段慢下来的故事：从一片原生林地开始，到如今四季可居的自然秘境。</p>
+      </div>
+      <div class="about-grid">
+        <figure class="about-figure">
+          <img src="https://images.unsplash.com/photo-1441974231531-c6227db76b6e?auto=format&fit=crop&w=1000&q=70" alt="伊甸园天堂庄园内阳光穿过树林的原生林地步道" loading="lazy" width="1000" height="750">
+          <figcaption>伊甸园天堂的林间步道，全程约 3.6 公里，穿行于原生杉木与苔藓之间。</figcaption>
+        </figure>
+        <div class="about-text">
+          <p><strong>伊甸园天堂</strong>坐落于云麓山南麓、镜湖西岸，占地约 1,200 亩，其中超过七成保留了原生林地与湿地形态。庄园在规划之初便定下一条原则：让建筑退后一步，让自然走到前面。</p>
+          <p>这里的客房沿着等高线错落分布，最远的两栋院落之间相隔约 400 米，中间由木栈道与苔径连接。清晨，雾气会先从湖面升起，再慢慢漫过草坪；傍晚，山脊线把最后一束光留得格外久。伊甸园天堂不追逐热闹，它更像一处被认真照料的秘境，等待同样珍惜安静的人。</p>
+          <p>十二年间，伊甸园天堂逐步完善了四季康养、自然教育、轻户外与在地饮食四条体验主线，并建立起会员礼遇体系。我们相信，真正的度假不是逃离，而是让身体与四季重新对上节奏。</p>
+          <div class="facts">
+            <div class="fact"><b>1,200 亩</b><span>原生林地与湿地保护范围</span></div>
+            <div class="fact"><b>96 间</b><span>山景、湖景与林间院落客房</span></div>
+            <div class="fact"><b>4 季</b><span>春樱、夏溪、秋叶、冬雾主题季</span></div>
+            <div class="fact"><b>12 年</b><span>自然秘境运营与生态养护经验</span></div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 四季景致 -->
+  <section id="seasons" class="alt-bg" aria-labelledby="seasons-title">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="eyebrow">四季景致</span>
+        <h2 class="sec-title" id="seasons-title">春樱、夏溪、秋叶、冬雾：伊甸园天堂的四张面孔</h2>
+        <p class="sec-desc">同一片山林，在四个月份呈现出完全不同的气质。伊甸园天堂的景致不靠布景，而靠时间本身。</p>
+      </div>
+      <div class="grid-cards">
+        <article class="card">
+          <img src="https://images.unsplash.com/photo-1522383225653-ed111181a951?auto=format&fit=crop&w=700&q=70" alt="伊甸园天堂春季樱花小径与湖畔草坪" loading="lazy" width="700" height="480">
+          <div class="card-body">
+            <span class="chip">三月至五月</span>
+            <h3>春 · 樱花小径</h3>
+            <p>沿湖 800 米的樱花小径进入盛放期，花瓣落在木栈道上，踩上去有细微的声响。春季的自然课堂也在这时开课，带孩子辨认第一批返青的蕨类。</p>
+          </div>
+        </article>
+        <article class="card">
+          <img src="https://images.unsplash.com/photo-1501785888041-af3ef285b470?auto=format&fit=crop&w=700&q=70" alt="伊甸园天堂夏季溪流与山谷浓绿草木" loading="lazy" width="700" height="480">
+          <div class="card-body">
+            <span class="chip">六月至八月</span>
+            <h3>夏 · 溪谷清凉</h3>
+            <p>山泉沿溪谷而下，形成三处浅滩。午后气温比城区低三到五度，是伊甸园天堂最受家庭欢迎的季节，溪边野餐与夜间观星几乎每日都有。</p>
+          </div>
+        </article>
+        <article class="card">
+          <img src="https://images.unsplash.com/photo-1507371341162-763b5e419408?auto=format&fit=crop&w=700&q=70" alt="伊甸园天堂秋季山林层叠红叶与晨雾" loading="lazy" width="700" height="480">
+          <div class="card-body">
+            <span class="chip">九月至十一月</span>
+            <h3>秋 · 层林尽染</h3>
+            <p>枫香、乌桕与银杏依次变色，山脊从绿转金再到赭红，约持续六周。秋季的徒步向导出团频次最高，登顶后可俯瞰整面镜湖。</p>
+          </div>
+        </article>
+        <article class="card">
+          <img src="https://images.unsplash.com/photo-1482192505345-5655af888cc4?auto=format&fit=crop&w=700&q=70" alt="伊甸园天堂冬季湖面晨雾与暖光庭院" loading="lazy" width="700" height="480">
+          <div class="card-body">
+            <span class="chip">十二月至二月</span>
+            <h3>冬 · 湖上薄雾</h3>
+            <p>清晨湖面升起薄雾，温泉汤池的水汽与之相接。冬季是伊甸园天堂最安静的时段，围炉煮茶、林间读书会与手作工坊轮番开放。</p>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- 度假体验 -->
+  <section id="experiences" aria-labelledby="exp-title">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="eyebrow">度假体验</span>
+        <h2 class="sec-title" id="exp-title">在伊甸园天堂，把一天交给自然安排</h2>
+        <p class="sec-desc">从清晨的林地漫步到夜里的观星台，伊甸园天堂的体验项目按季节轮换。按类型筛选，找到适合你的那一项。</p>
+      </div>
+      <div class="filter-bar" role="group" aria-label="体验类型筛选">
+        <button type="button" data-filter="all" aria-pressed="true">全部</button>
+        <button type="button" data-filter="nature" aria-pressed="false">自然探索</button>
+        <button type="button" data-filter="wellness" aria-pressed="false">康养静修</button>
+        <button type="button" data-filter="family" aria-pressed="false">亲子同行</button>
+        <button type="button" data-filter="food" aria-pressed="false">在地饮食</button>
+      </div>
+      <div class="exp-grid" id="expGrid">
+        <article class="exp-item" data-cat="nature">
+          <span class="num">01 / 自然探索</span>
+          <h3>林间晨间漫步</h3>
+          <p>每日 7:00 由自然向导带队，沿 3.6 公里林地步道慢行，讲解苔藓、鸟类与季节变化。全程约 80 分钟，适合初次到访伊甸园天堂的住客。</p>
+        </article>
+        <article class="exp-item" data-cat="wellness">
+          <span class="num">02 / 康养静修</span>
+          <h3>湖景温泉汤池</h3>
+          <p>六座半开放汤池沿湖岸错落分布，水温分 38℃ 与 41℃ 两档。冬季雾气升腾时，是伊甸园天堂最受欢迎的一处静修空间。</p>
+        </article>
+        <article class="exp-item" data-cat="family">
+          <span class="num">03 / 亲子同行</span>
+          <h3>自然教育课堂</h3>
+          <p>面向 5 至 12 岁儿童，以林地采集、种子辨识与手作标本为主。每周三、周六开课，家长可陪同参与，是伊甸园天堂亲子客群的核心项目。</p>
+        </article>
+        <article class="exp-item" data-cat="food">
+          <span class="num">04 / 在地饮食</span>
+          <h3>山野长桌宴</h3>
+          <p>食材取自庄园菜园与周边村落，按节气更换菜单。长桌设于草坪或林下，每场限 24 位，需提前一日预约。</p>
+        </article>
+        <article class="exp-item" data-cat="nature">
+          <span class="num">05 / 自然探索</span>
+          <h3>夜间观星台</h3>
+          <p>庄园西侧观星台远离光源干扰，配备两台折返式望远镜。晴夜可辨识夏季银河与冬季亮星，由驻场讲解员陪同。</p>
+        </article>
+        <article class="exp-item" data-cat="wellness">
+          <span class="num">06 / 康养静修</span>
+          <h3>林间冥想与呼吸课</h3>
+          <p>清晨或黄昏于杉木平台进行，围绕呼吸节律与身体觉察展开，每节 50 分钟。适合希望放慢节奏、调整睡眠的住客。</p>
+        </article>
+        <article class="exp-item" data-cat="family">
+          <span class="num">07 / 亲子同行</span>
+          <h3>溪谷浅滩戏水</h3>
+          <p>夏季开放的三处浅滩水深不超过 40 厘米，配有救生员与遮阳棚。伊甸园天堂为儿童提供防滑溯溪鞋租借服务。</p>
+        </article>
+        <article class="exp-item" data-cat="food">
+          <span class="num">08 / 在地饮食</span>
+          <h3>围炉煮茶与手作点心</h3>
+          <p>冬季限定，于湖畔茶室进行。选用本地高山茶与庄园自种香草，搭配现烤米糕，适合三两好友围坐半日。</p>
+        </article>
+        <article class="exp-item" data-cat="nature">
+          <span class="num">09 / 自然探索</span>
+          <h3>秋日登顶徒步</h3>
+          <p>单程约 2.4 公里，累计爬升 320 米，登顶后可俯瞰镜湖全景。秋季由向导带队，沿途讲解变色树种的差异。</p>
+        </article>
+      </div>
+      <p class="filter-empty" id="filterEmpty" hidden>该类型暂无体验项目，试试切换其他分类。</p>
+    </div>
+  </section>
+
+  <!-- 会员礼遇 -->
+  <section id="member" class="alt-bg" aria-labelledby="member-title">
+    <div class="wrap">
+      <div class="member-panel">
+        <div>
+          <h2 id="member-title">伊甸园天堂会员礼遇：让每次归来都被记得</h2>
+          <p>会员体系围绕“常来”与“慢住”设计。伊甸园天堂相信，熟悉一片山林需要时间，而时间值得被好好对待。</p>
+          <ul class="member-list">
+            <li>全年不限次预约山景与湖景院落，旺季保留专属房量</li>
+            <li>每季度一封《秘境手记》，记录庄园物候与当季体验日程</li>
+            <li>康养项目优先排期，温泉汤池与冥想课可提前七日锁定</li>
+            <li>自然教育课堂与山野长桌宴享受会员专属席位</li>
+            <li>生日当月获赠林间下午茶一份与手作香草礼盒</li>
+          </ul>
+          <div class="member-cta">
+            <button class="btn btn-primary" type="button" id="joinBtn">申请成为会员</button>
+            <a class="btn btn-ghost" href="#faq" style="border-color:rgba(255,255,255,.45)">查看会员常见问题</a>
+          </div>
+        </div>
+        <div class="member-visual">
+          <img src="https://images.unsplash.com/photo-1470770841072-f978cf4d019e?auto=format&fit=crop&w=900&q=70" alt="伊甸园天堂湖畔山景与清晨薄雾中的度假院落" loading="lazy" width="900" height="720">
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 庄园动态 -->
+  <section id="news" aria-labelledby="news-title">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="eyebrow">庄园动态</span>
+        <h2 class="sec-title" id="news-title">伊甸园天堂近期资讯与季节预告</h2>
+        <p class="sec-desc">物候、活动与运营安排，都会在这里第一时间更新。伊甸园天堂官网希望你在出发前，就知道山里正在发生什么。</p>
+      </div>
+      <div class="news-grid">
+        <figure class="news-main">
+          <img src="https://images.unsplash.com/photo-1472396961693-142e6e269027?auto=format&fit=crop&w=1100&q=70" alt="伊甸园天堂冬季湖面晨雾与林间木栈道景观" loading="lazy" width="1100" height="690">
+          <figcaption>
+            <time datetime="2026-12-01">2026 年 12 月 1 日</time>
+            <h3>冬季观雾季正式开启，湖景院落预约开放至次年二月</h3>
+            <p>今年镜湖薄雾出现时间较往年略早，清晨六时至八时为最佳观赏时段，庄园已增设两处观景平台。</p>
+          </figcaption>
+        </figure>
+        <article class="news-item">
+          <time datetime="2026-11-22">2026 年 11 月 22 日</time>
+          <h3>自然教育课堂冬季课表发布</h3>
+          <p>新增“冬芽观察”与“鸟巢寻访”两个主题，每周三、周六开课，需提前预约。</p>
+          <a class="read-link" href="#experiences">查看体验项目 →</a>
+        </article>
+        <article class="news-item">
+          <time datetime="2026-11-10">2026 年 11 月 10 日</time>
+          <h3>山野长桌宴冬季菜单更新</h3>
+          <p>以根茎类与窖藏食材为主，搭配庄园自种香草，每场限 24 位，需提前一日预约。</p>
+          <a class="read-link" href="#experiences">了解在地饮食 →</a>
+        </article>
+        <article class="news-item">
+          <time datetime="2026-10-28">2026 年 10 月 28 日</time>
+          <h3>林地步道完成年度生态养护</h3>
+          <p>3.6 公里步道完成苔藓保护与木栈道加固，部分路段拓宽后更适合家庭同行。</p>
+          <a class="read-link" href="#about">查看秘境概览 →</a>
+        </article>
+        <article class="news-item">
+          <time datetime="2026-10-12">2026 年 10 月 12 日</time>
+          <h3>会员《秘境手记》秋季刊寄出</h3>
+          <p>本期收录秋叶变色记录、向导访谈与冬季活动预告，会员可在前台补领纸质版。</p>
+          <a class="read-link" href="#member">了解会员礼遇 →</a>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- 住客口碑 -->
+  <section id="reviews" class="alt-bg" aria-labelledby="reviews-title">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="eyebrow">住客口碑</span>
+        <h2 class="sec-title" id="reviews-title">住过伊甸园天堂的人，这样描述那片山林</h2>
+        <p class="sec-desc">以下评价来自近三个月的住客回访记录，经本人同意后摘录。喜欢或收藏，都是对这片秘境的一次回应。</p>
+      </div>
+      <div class="review-grid">
+        <article class="review">
+          <div class="stars" aria-label="五星评价">★★★★★</div>
+          <blockquote>“带孩子住了三晚，最难忘的是清晨跟着向导走林间步道。伊甸园天堂不催你赶行程，反而让人愿意早起。自然教育课堂的老师很有耐心，孩子回来还在画苔藓。”</blockquote>
+          <div class="who">
+            <span class="avatar" aria-hidden="true">林</span>
+            <div><b>林女士</b><small>亲子出行 · 湖景院落</small></div>
+          </div>
+          <div class="like-row">
+            <button class="like-btn" type="button" data-likes="126"><span aria-hidden="true">♡</span> 有用 <span class="like-num">126</span></button>
+            <button class="fav-btn" type="button">收藏</button>
+          </div>
+        </article>
+        <article class="review">
+          <div class="stars" aria-label="五星评价">★★★★★</div>
+          <blockquote>“冬天来的，湖上薄雾比照片还好看。汤池水温刚好，泡完在茶室围炉煮茶，一坐就是一下午。伊甸园天堂官网的季节预告很准，出发前特意看了观雾时间。”</blockquote>
+          <div class="who">
+            <span class="avatar" aria-hidden="true">周</span>
+            <div><b>周先生</b><small>双人静修 · 山景院落</small></div>
+          </div>
+          <div class="like-row">
+            <button class="like-btn" type="button" data-likes="89"><span aria-hidden="true">♡</span> 有用 <span class="like-num">89</span></button>
+            <button class="fav-btn" type="button">收藏</button>
+          </div>
+        </article>
+        <article class="review">
+          <div class="stars" aria-label="四星半评价">★★★★☆</div>
+          <blockquote>“秋天的山脊线层次太丰富了，登顶徒步值得多留半天。长桌宴的食材很新鲜，菜单按节气换。唯一的小建议是旺季餐厅位置紧张，最好提前预约。”</blockquote>
+          <div class="who">
+            <span class="avatar" aria-hidden="true">陈</span>
+            <div><b>陈女士</b><small>好友同行 · 会员住客</small></div>
+          </div>
+          <div class="like-row">
+            <button class="like-btn" type="button" data-likes="74"><span aria-hidden="true">♡</span> 有用 <span class="like-num">74</span></button>
+            <button class="fav-btn" type="button">收藏</button>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- FAQ -->
+  <section id="faq" aria-labelledby="faq-title">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="eyebrow">常见问题</span>
+        <h2 class="sec-title" id="faq-title">关于伊甸园天堂，你可能想问的几件事</h2>
+        <p class="sec-desc">交通、季节、亲子与会员相关的问题，我们都整理在这里。若仍有疑问，欢迎通过官网分享入口获取联系方式。</p>
+      </div>
+      <div class="faq-list">
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">
+            伊甸园天堂适合带多大年龄的孩子？
+            <span class="ind" aria-hidden="true">+</span>
+          </button>
+          <div class="faq-a">
+            <p>自然教育课堂面向 5 至 12 岁儿童，溪谷浅滩戏水区适合 6 岁以上并需家长陪同。庄园内步道平缓，推车可通行，学龄前家庭也常选择短住两晚。</p>
+          </div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">
+            哪个季节来伊甸园天堂最合适？
+            <span class="ind" aria-hidden="true">+</span>
+          </button>
+          <div class="faq-a">
+            <p>四季各有侧重：春季看樱花小径，夏季适合亲子戏水，秋季徒步观叶最佳，冬季则是温泉与观雾的旺季。若偏好安静，建议选择十二月至二月的工作日。</p>
+          </div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">
+            会员礼遇需要额外付费吗？
+            <span class="ind" aria-hidden="true">+</span>
+          </button>
+          <div class="faq-a">
+            <p>会员体系以年度申请制开放，具体权益包含房量保留、康养优先排期与《秘境手记》寄送等。可通过页面下方申请入口提交信息，庄园顾问会在一至两个工作日内联系确认。</p>
+          </div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">
+            庄园内是否提供接送服务？
+            <span class="ind" aria-hidden="true">+</span>
+          </button>
+          <div class="faq-a">
+            <p>庄园提供山脚游客中心的接驳车服务，车程约 18 分钟，班次随季节调整。抵达前一日确认行程即可安排，具体时刻可向住客服务台咨询。</p>
+          </div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">
+            雨雪天气会影响体验项目吗？
+            <span class="ind" aria-hidden="true">+</span>
+          </button>
+          <div class="faq-a">
+            <p>林间漫步与登顶徒步在雨天会改为室内自然讲座或林下长廊讲解；温泉汤池与手作工坊正常开放。天气变化时，驻场向导会在前一晚通知当日安排。</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 订阅 -->
+  <section id="subscribe" aria-labelledby="sub-title">
+    <div class="wrap">
+      <div class="subscribe">
+        <div>
+          <h2 id="sub-title">订阅《秘境手记》，先一步知道山里的事</h2>
+          <p>每月一封，包含伊甸园天堂的物候观察、当季体验排期与会员礼遇更新。我们不发广告，只记录山林的节奏。</p>
+        </div>
+        <form class="sub-form" id="subForm" novalidate>
+          <label class="sr-only" for="emailInput">输入你的邮箱</label>
+          <input type="email" id="emailInput" name="email" placeholder="请输入邮箱地址" autocomplete="email" required>
+          <button class="btn btn-primary" type="submit">立即订阅</button>
+        </form>
+        <p class="form-msg" id="formMsg" role="status" aria-live="polite"></p>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="site-footer">
+  <div class="wrap">
+    <div class="foot-grid">
+      <div>
+        <div class="foot-logo"><span class="mark" aria-hidden="true">伊</span>伊甸园天堂</div>
+        <p>伊甸园天堂官网 · 山湖之间的自然秘境度假庄园。十二年守护一片原生林地，让四季成为最好的行程。</p>
+        <div class="share-row">
+          <button type="button" id="copyLinkBtn">复制官网链接</button>
+          <button type="button" id="footShareBtn">分享给同行的人</button>
+        </div>
+      </div>
+      <div>
+        <h3>秘境导览</h3>
+        <ul>
+          <li><a href="#about">秘境概览</a></li>
+          <li><a href="#seasons">四季景致</a></li>
+          <li><a href="#experiences">度假体验</a></li>
+          <li><a href="#member">会员礼遇</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>资讯与服务</h3>
+        <ul>
+          <li><a href="#news">庄园动态</a></li>
+          <li><a href="#reviews">住客口碑</a></li>
+          <li><a href="#faq">常见问题</a></li>
+          <li><a href="#subscribe">订阅手记</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>联系庄园</h3>
+        <ul>
+          <li>地址：云麓山南麓 · 镜湖西岸</li>
+          <li>接驳：山脚游客中心每日班次</li>
+          <li>咨询：官网分享入口获取</li>
+          <li>运营：全年无休 · 四季开放</li>
+        </ul>
+      </div>
+    </div>
+    <div class="copyright">
+      <span>© 2026 伊甸园天堂 · 保留所有权利</span>
+      <span>伊甸园天堂度假庄园 · 伊甸园天堂自然秘境 · 内容更新于 2026 年 12 月 3 日</span>
+    </div>
+  </div>
+</footer>
+
+<button id="toTop" type="button" aria-label="回到页面顶部">↑</button>
+<div id="toast" role="status" aria-live="polite"></div>
+
+<script>
+(function(){
+  "use strict";
+
+  /* Toast 提示 */
+  var toast = document.getElementById('toast');
+  var toastTimer = null;
+  function showToast(msg){
+    toast.textContent = msg;
+    toast.classList.add('show');
+    if(toastTimer) clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toast.classList.remove('show'); }, 2400);
+  }
+
+  /* 移动端导航折叠 */
+  var menuToggle = document.getElementById('menuToggle');
+  var primaryNav = document.getElementById('primaryNav');
+  menuToggle.addEventListener('click', function(){
+    var open = primaryNav.classList.toggle('open');
+    menuToggle.setAttribute('aria-expanded', open ? 'true' : 'false');
+    menuToggle.setAttribute('aria-label', open ? '收起导航菜单' : '展开导航菜单');
+  });
+  primaryNav.querySelectorAll('a').forEach(function(a){
+    a.addEventListener('click', function(){
+      primaryNav.classList.remove('open');
+      menuToggle.setAttribute('aria-expanded','false');
+      menuToggle.setAttribute('aria-label','展开导航菜单');
+    });
+  });
+
+  /* 体验类型筛选 */
+  var filterBtns = document.querySelectorAll('.filter-bar button');
+  var expItems = document.querySelectorAll('.exp-item');
+  var filterEmpty = document.getElementById('filterEmpty');
+  filterBtns.forEach(function(btn){
+    btn.addEventListener('click', function(){
+      filterBtns.forEach(function(b){ b.setAttribute('aria-pressed','false'); });
+      btn.setAttribute('aria-pressed','true');
+      var cat = btn.getAttribute('data-filter');
+      var visible = 0;
+      expItems.forEach(function(item){
+        var match = (cat === 'all') || item.getAttribute('data-cat') === cat;
+        item.classList.toggle('hide', !match);
+        if(match) visible++;
+      });
+      filterEmpty.hidden = visible !== 0;
+    });
+  });
+
+  /* 点赞 */
+  document.querySelectorAll('.like-btn').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var base = parseInt(btn.getAttribute('data-likes'), 10) || 0;
+      var numEl = btn.querySelector('.like-num');
+      var liked = btn.classList.toggle('liked');
+      var icon = btn.querySelector('span[aria-hidden]');
+      if(liked){
+        numEl.textContent = base + 1;
+        btn.setAttribute('data-likes', base + 1);
+        if(icon) icon.textContent = '♥';
+        showToast('已标记为「有用」，谢谢你的反馈');
+      } else {
+        numEl.textContent = base - 1;
+        btn.setAttribute('data-likes', base - 1);
+        if(icon) icon.textContent = '♡';
+        showToast('已取消「有用」标记');
+      }
+    });
+  });
+
+  /* 收藏 */
+  document.querySelectorAll('.fav-btn').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var on = btn.classList.toggle('faved');
+      btn.textContent = on ? '已收藏' : '收藏';
+      showToast(on ? '已收藏这条住客评价' : '已取消收藏');
+    });
+  });
+
+  /* 回到顶部 */
+  var toTop = document.getElementById('toTop');
+  window.addEventListener('scroll', function(){
+    if(window.scrollY > 480){ toTop.classList.add('show'); }
+    else { toTop.classList.remove('show'); }
+  }, {passive:true});
+  toTop.addEventListener('click', function(){
+    window.scrollTo({ top: 0, behavior: 'smooth' });
+  });
+
+  /* FAQ 展开折叠 */
+  document.querySelectorAll('.faq-item').forEach(function(item){
+    var q = item.querySelector('.faq-q');
+    var a = item.querySelector('.faq-a');
+    q.addEventListener('click', function(){
+      var open = q.getAttribute('aria-expanded') === 'true';
+      document.querySelectorAll('.faq-item').forEach(function(other){
+        if(other !== item){
+          other.classList.remove('open');
+          other.querySelector('.faq-q').setAttribute('aria-expanded','false');
+          other.querySelector('.faq-a').style.maxHeight = '0px';
+        }
+      });
+      if(open){
+        q.setAttribute('aria-expanded','false');
+        a.style.maxHeight = '0px';
+        item.classList.remove('open');
+      } else {
+        q.setAttribute('aria-expanded','true');
+        a.style.maxHeight = a.scrollHeight + 24 + 'px';
+        item.classList.add('open');
+      }
+    });
+  });
+
+  /* 订阅表单 */
+  var subForm = document.getElementById('subForm');
+  var emailInput = document.getElementById('emailInput');
+  var formMsg = document.getElementById('formMsg');
+  subForm.addEventListener('submit', function(e){
+    e.preventDefault();
+    var v = emailInput.value.trim();
+    if(!v){
+      formMsg.textContent = '请先填写邮箱地址。';
+      emailInput.focus();
+      return;
+    }
+    var ok = /^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(v);
+    if(!ok){
+      formMsg.textContent = '邮箱格式似乎不对，请检查后再试。';
+      emailInput.focus();
+      return;
+    }
+    formMsg.textContent = '订阅成功，下一封《秘境手记》将寄往 ' + v + '。';
+    showToast('订阅成功，感谢关注伊甸园天堂');
+    subForm.reset();
+  });
+
+  /* 复制链接 */
+  function copyLink(){
+    var url = window.location.href;
+    if(navigator.clipboard && navigator.clipboard.writeText){
+      navigator.clipboard.writeText(url).then(function(){
+        showToast('官网链接已复制，可分享给同行的人');
+      }).catch(function(){
+        showToast('请手动复制浏览器地址栏中的官网链接');
+      });
+    } else {
+      var ta = document.createElement('textarea');
+      ta.value = url;
+      ta.style.position = 'fixed';
+      ta.style.opacity = '0';
+      document.body.appendChild(ta);
+      ta.select();
+      try { document.execCommand('copy'); showToast('官网链接已复制，可分享给同行的人'); }
+      catch(err){ showToast('请手动复制浏览器地址栏中的官网链接'); }
+      document.body.removeChild(ta);
+    }
+  }
+  document.getElementById('copyLinkBtn').addEventListener('click', copyLink);
+
+  /* 分享 */
+  function shareSite(){
+    if(navigator.share){
+      navigator.share({
+        title: '伊甸园天堂官网',
+        text: '山湖之间的自然秘境度假庄园，四季景致与康养体验一站呈现。',
+        url: window.location.href
+      }).catch(function(){ /* 用户取消不提示 */ });
+    } else {
+      copyLink();
+    }
+  }
+  document.getElementById('shareBtn').addEventListener('click', shareSite);
+  document.getElementById('footShareBtn').addEventListener('click', shareSite);
+
+  /* 会员申请入口 */
+  document.getElementById('joinBtn').addEventListener('click', function(){
+    showToast('会员申请已登记，庄园顾问将在一至两个工作日内联系你');
+  });
+})();
+</script>
+</body>
+  </html>
