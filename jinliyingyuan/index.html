@@ -1,0 +1,883 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>金丽影院在线观看_金丽影院高清影视_金丽影院在线观看平台</title>
+<meta name="description" content="金丽影院在线观看官方门户，提供高清影视在线观看、热门影片推荐、观影指南与会员服务，在家也能享受清晰流畅的金丽影院在线观看体验。">
+<meta name="keywords" content="金丽影院在线观看,金丽影院高清影视,金丽影院在线观看平台">
+<meta name="theme-color" content="#123b5e">
+<link rel="canonical" href="https://www.jinli-cinema.example.com/">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "WebSite",
+  "name": "金丽影院",
+  "alternateName": "金丽影院在线观看",
+  "url": "https://www.jinli-cinema.example.com/",
+  "description": "金丽影院在线观看官方门户，提供高清影视在线观看与观影指南。",
+  "inLanguage": "zh-CN",
+  "publisher": {
+    "@type": "Organization",
+    "name": "金丽影院",
+    "logo": "https://www.jinli-cinema.example.com/logo.png"
+  }
+}
+</script>
+<style>
+  :root{
+    --brand:#1c5d8c;
+    --brand-deep:#123b5e;
+    --brand-light:#3f89bd;
+    --accent:#e0a33a;
+    --accent-soft:#f6e3bf;
+    --ink:#1b2832;
+    --ink-soft:#485a68;
+    --line:#d7e3ec;
+    --bg:#f3f8fb;
+    --card:#ffffff;
+    --radius:14px;
+    --shadow:0 8px 24px rgba(18,59,94,.10);
+    --maxw:1180px;
+  }
+  *{box-sizing:border-box;margin:0;padding:0}
+  html{scroll-behavior:smooth;scroll-padding-top:76px}
+  body{
+    font-family:"PingFang SC","Microsoft YaHei","Hiragino Sans GB",system-ui,-apple-system,sans-serif;
+    color:var(--ink);
+    background:var(--bg);
+    line-height:1.75;
+    -webkit-font-smoothing:antialiased;
+  }
+  img{max-width:100%;height:auto;display:block}
+  a{color:var(--brand);text-decoration:none}
+  a:hover,a:focus{color:var(--brand-deep);text-decoration:underline}
+  ul{list-style:none}
+  .wrap{width:100%;max-width:var(--maxw);margin:0 auto;padding:0 1.25rem}
+  .sr-only{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
+
+  /* 顶部导航 */
+  .site-header{
+    position:sticky;top:0;z-index:60;
+    background:rgba(255,255,255,.94);
+    backdrop-filter:blur(8px);
+    border-bottom:1px solid var(--line);
+  }
+  .nav-bar{
+    display:flex;align-items:center;justify-content:space-between;
+    gap:1rem;min-height:66px;flex-wrap:wrap;
+  }
+  .logo{
+    display:flex;align-items:center;gap:.55rem;
+    font-size:1.28rem;font-weight:800;letter-spacing:.02em;
+    color:var(--brand-deep);text-decoration:none;
+  }
+  .logo:hover{text-decoration:none;color:var(--brand-deep)}
+  .logo-mark{
+    width:38px;height:38px;border-radius:11px;
+    background:linear-gradient(135deg,var(--brand) 0%,var(--brand-light) 60%,var(--accent) 140%);
+    color:#fff;display:grid;place-items:center;
+    font-size:1rem;font-weight:800;letter-spacing:0;
+    box-shadow:0 4px 12px rgba(28,93,140,.32);
+  }
+  .nav-toggle{
+    display:none;border:1px solid var(--line);background:#fff;
+    border-radius:10px;padding:.42rem .7rem;cursor:pointer;
+    font-size:1rem;color:var(--brand-deep);line-height:1;
+  }
+  .nav-toggle:focus{outline:2px solid var(--brand-light);outline-offset:2px}
+  .nav-list{display:flex;align-items:center;gap:.35rem;flex-wrap:wrap}
+  .nav-list a{
+    display:block;padding:.45rem .78rem;border-radius:9px;
+    font-size:.95rem;color:var(--ink-soft);font-weight:500;
+  }
+  .nav-list a:hover,.nav-list a:focus{
+    background:#e7f1f8;color:var(--brand-deep);text-decoration:none;
+  }
+  .nav-list a.active{background:var(--brand);color:#fff}
+
+  /* 英雄区 */
+  .hero{
+    position:relative;overflow:hidden;
+    background:
+      radial-gradient(1100px 420px at 82% -10%,rgba(224,163,58,.22),transparent 65%),
+      linear-gradient(160deg,var(--brand-deep) 0%,var(--brand) 58%,#2f7bab 100%);
+    color:#fff;
+  }
+  .hero::after{
+    content:"";position:absolute;inset:auto -10% -60% 40%;
+    height:320px;background:radial-gradient(closest-side,rgba(255,255,255,.14),transparent);
+    pointer-events:none;
+  }
+  .hero-inner{
+    display:grid;grid-template-columns:1.15fr .85fr;gap:2.4rem;
+    align-items:center;padding:3.4rem 0 3.6rem;position:relative;z-index:2;
+  }
+  .hero-tag{
+    display:inline-block;font-size:.82rem;letter-spacing:.12em;
+    background:rgba(255,255,255,.16);border:1px solid rgba(255,255,255,.3);
+    padding:.28rem .8rem;border-radius:999px;margin-bottom:1.05rem;
+  }
+  .hero h1{
+    font-size:clamp(1.62rem,3.6vw,2.5rem);
+    line-height:1.32;font-weight:800;letter-spacing:.01em;
+  }
+  .hero h1 em{font-style:normal;color:var(--accent-soft)}
+  .hero p.lead{
+    margin-top:1rem;font-size:clamp(.95rem,1.6vw,1.06rem);
+    color:#dfeaf3;max-width:38rem;
+  }
+  .hero-actions{display:flex;flex-wrap:wrap;gap:.8rem;margin-top:1.6rem}
+  .btn{
+    display:inline-flex;align-items:center;gap:.45rem;
+    padding:.66rem 1.3rem;border-radius:999px;font-weight:600;font-size:.96rem;
+    border:1px solid transparent;cursor:pointer;transition:.2s ease;
+    font-family:inherit;
+  }
+  .btn-primary{background:var(--accent);color:#2a1c02}
+  .btn-primary:hover{background:#efb954;color:#2a1c02;text-decoration:none;transform:translateY(-1px)}
+  .btn-ghost{background:rgba(255,255,255,.1);color:#fff;border-color:rgba(255,255,255,.45)}
+  .btn-ghost:hover{background:rgba(255,255,255,.2);color:#fff;text-decoration:none;transform:translateY(-1px)}
+  .btn:focus-visible{outline:3px solid var(--accent-soft);outline-offset:3px}
+  .hero-stats{
+    display:flex;gap:1.9rem;margin-top:2rem;flex-wrap:wrap;
+  }
+  .hero-stats div strong{display:block;font-size:1.4rem;font-weight:800;color:#fff}
+  .hero-stats div span{font-size:.82rem;color:#c6dcec;letter-spacing:.04em}
+
+  .hero-visual{
+    background:rgba(255,255,255,.09);border:1px solid rgba(255,255,255,.24);
+    border-radius:20px;padding:.9rem;box-shadow:0 18px 44px rgba(6,26,44,.34);
+  }
+  .hero-visual .screen{
+    border-radius:13px;overflow:hidden;background:#0d2438;
+    aspect-ratio:16/9;
+  }
+  .hero-visual .screen img{width:100%;height:100%;object-fit:cover}
+  .hero-visual .meta{
+    display:flex;justify-content:space-between;align-items:center;
+    font-size:.82rem;color:#cfe2f0;padding:.7rem .35rem .15rem;
+  }
+  .dot{width:8px;height:8px;border-radius:50%;background:#5fd39a;display:inline-block;margin-right:.35rem}
+
+  /* 通用区块 */
+  section{padding:3.6rem 0}
+  .section-head{max-width:46rem;margin-bottom:2.1rem}
+  .kicker{
+    font-size:.8rem;letter-spacing:.18em;color:var(--brand-light);
+    font-weight:700;text-transform:uppercase;
+  }
+  .section-head h2{
+    font-size:clamp(1.35rem,2.7vw,1.85rem);
+    color:var(--brand-deep);line-height:1.4;margin-top:.35rem;font-weight:800;
+  }
+  .section-head p{margin-top:.7rem;color:var(--ink-soft);font-size:.98rem}
+  .alt-bg{background:#fff;border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
+
+  /* 卡片网格 */
+  .grid{display:grid;gap:1.35rem}
+  .grid-3{grid-template-columns:repeat(3,1fr)}
+  .grid-2{grid-template-columns:repeat(2,1fr)}
+  .card{
+    background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+    padding:1.35rem 1.4rem;box-shadow:var(--shadow);
+    transition:transform .22s ease,box-shadow .22s ease,border-color .22s ease;
+  }
+  .card:hover{transform:translateY(-4px);box-shadow:0 14px 30px rgba(18,59,94,.16);border-color:#bcd6e7}
+  .card h3{font-size:1.06rem;color:var(--brand-deep);margin-bottom:.5rem;font-weight:700}
+  .card p{font-size:.93rem;color:var(--ink-soft)}
+  .card .badge{
+    display:inline-block;font-size:.74rem;letter-spacing:.06em;
+    background:#e7f1f8;color:var(--brand);border-radius:999px;
+    padding:.12rem .6rem;margin-bottom:.7rem;font-weight:600;
+  }
+
+  /* 影片列表 */
+  .film-grid{grid-template-columns:repeat(4,1fr)}
+  .film{
+    background:#fff;border:1px solid var(--line);border-radius:var(--radius);
+    overflow:hidden;box-shadow:var(--shadow);display:flex;flex-direction:column;
+    transition:transform .22s ease,box-shadow .22s ease;
+  }
+  .film:hover{transform:translateY(-5px);box-shadow:0 16px 34px rgba(18,59,94,.18)}
+  .film .thumb{aspect-ratio:3/4;overflow:hidden;background:#dce8f1}
+  .film .thumb img{width:100%;height:100%;object-fit:cover;transition:transform .4s ease}
+  .film:hover .thumb img{transform:scale(1.05)}
+  .film .body{padding:.85rem 1rem 1rem;flex:1;display:flex;flex-direction:column;gap:.35rem}
+  .film .body h3{font-size:.98rem;color:var(--brand-deep);font-weight:700}
+  .film .body p{font-size:.84rem;color:var(--ink-soft);flex:1}
+  .film .row{display:flex;justify-content:space-between;align-items:center;font-size:.8rem;color:var(--brand)}
+  .film .row .score{font-weight:800;color:var(--accent)}
+
+  /* 筛选条 */
+  .filter-bar{
+    display:flex;flex-wrap:wrap;gap:.6rem;margin-bottom:1.6rem;
+  }
+  .chip{
+    border:1px solid var(--line);background:#fff;color:var(--ink-soft);
+    border-radius:999px;padding:.4rem 1rem;font-size:.88rem;cursor:pointer;
+    transition:.18s ease;font-family:inherit;
+  }
+  .chip:hover{border-color:var(--brand-light);color:var(--brand-deep)}
+  .chip.active{background:var(--brand);border-color:var(--brand);color:#fff;font-weight:600}
+  .chip:focus-visible{outline:2px solid var(--accent);outline-offset:2px}
+  .empty-tip{
+    display:none;padding:1.4rem;border:1px dashed var(--line);border-radius:var(--radius);
+    color:var(--ink-soft);text-align:center;background:#fff;
+  }
+
+  /* 搜索 */
+  .search-box{display:flex;gap:.6rem;margin-bottom:1.4rem;max-width:520px}
+  .search-box input{
+    flex:1;padding:.68rem 1rem;border:1px solid var(--line);border-radius:999px;
+    font-size:.94rem;font-family:inherit;color:var(--ink);background:#fff;
+  }
+  .search-box input:focus{outline:2px solid var(--brand-light);outline-offset:1px;border-color:var(--brand-light)}
+  .search-box button{border-radius:999px}
+
+  /* 特色横向 */
+  .feature-split{
+    display:grid;grid-template-columns:1fr 1fr;gap:2.4rem;align-items:center;
+  }
+  .feature-split img{border-radius:18px;box-shadow:var(--shadow)}
+  .feature-list{margin-top:1.1rem;display:grid;gap:.75rem}
+  .feature-list li{
+    display:flex;gap:.7rem;font-size:.94rem;color:var(--ink-soft);
+    background:#fff;border:1px solid var(--line);border-radius:11px;padding:.7rem .9rem;
+  }
+  .feature-list li b{color:var(--brand-deep)}
+  .tick{
+    flex:0 0 auto;width:1.35rem;height:1.35rem;border-radius:50%;
+    background:#e7f1f8;color:var(--brand);display:grid;place-items:center;
+    font-size:.8rem;font-weight:800;
+  }
+
+  /* 数据条 */
+  .stats-band{
+    background:linear-gradient(120deg,var(--brand-deep),var(--brand));
+    color:#fff;border-radius:20px;padding:2.1rem 1.6rem;
+    display:grid;grid-template-columns:repeat(4,1fr);gap:1.4rem;text-align:center;
+  }
+  .stats-band strong{display:block;font-size:clamp(1.4rem,3vw,2rem);font-weight:800;color:var(--accent-soft)}
+  .stats-band span{font-size:.86rem;color:#cfe2f0}
+
+  /* 指南文章 */
+  .article-list{display:grid;gap:1.2rem}
+  .article{
+    background:#fff;border:1px solid var(--line);border-radius:var(--radius);
+    padding:1.3rem 1.5rem;box-shadow:var(--shadow);
+  }
+  .article h3{font-size:1.08rem;color:var(--brand-deep);margin-bottom:.45rem}
+  .article p{font-size:.93rem;color:var(--ink-soft)}
+  .article .foot{
+    margin-top:.8rem;display:flex;flex-wrap:wrap;gap:1rem;
+    font-size:.8rem;color:#6d8294;align-items:center;
+  }
+  .like-btn{
+    border:1px solid var(--line);background:#f8fbfd;color:var(--brand);
+    border-radius:999px;padding:.24rem .8rem;font-size:.82rem;cursor:pointer;
+    font-family:inherit;transition:.18s ease;
+  }
+  .like-btn:hover{background:#e7f1f8;border-color:var(--brand-light)}
+  .like-btn.liked{background:var(--accent);border-color:var(--accent);color:#2a1c02;font-weight:700}
+  .like-btn:focus-visible{outline:2px solid var(--brand);outline-offset:2px}
+
+  /* FAQ */
+  .faq-item{
+    background:#fff;border:1px solid var(--line);border-radius:12px;
+    margin-bottom:.8rem;overflow:hidden;
+  }
+  .faq-q{
+    width:100%;text-align:left;background:none;border:0;cursor:pointer;
+    padding:1rem 1.2rem;font-size:.98rem;font-weight:600;color:var(--brand-deep);
+    display:flex;justify-content:space-between;align-items:center;gap:1rem;
+    font-family:inherit;
+  }
+  .faq-q:hover{background:#f5fafd}
+  .faq-q:focus-visible{outline:2px solid var(--brand-light);outline-offset:-2px}
+  .faq-q .mark{color:var(--brand-light);font-size:1.15rem;transition:transform .2s ease}
+  .faq-item.open .mark{transform:rotate(45deg)}
+  .faq-a{
+    max-height:0;overflow:hidden;transition:max-height .3s ease;
+    padding:0 1.2rem;color:var(--ink-soft);font-size:.92rem;
+  }
+  .faq-item.open .faq-a{max-height:340px;padding:0 1.2rem 1.05rem}
+
+  /* CTA */
+  .cta-band{
+    background:linear-gradient(135deg,#0f3350,#1c5d8c 55%,#2f7bab);
+    color:#fff;border-radius:22px;padding:2.6rem 2rem;text-align:center;
+    box-shadow:0 18px 40px rgba(15,51,80,.28);
+  }
+  .cta-band h2{font-size:clamp(1.3rem,2.6vw,1.8rem);margin-bottom:.7rem;font-weight:800}
+  .cta-band p{color:#d5e5f1;max-width:36rem;margin:0 auto 1.5rem;font-size:.96rem}
+
+  /* 页脚 */
+  .site-footer{
+    background:#0e2c44;color:#b9cfdf;padding:2.8rem 0 1.6rem;margin-top:3rem;
+  }
+  .footer-grid{
+    display:grid;grid-template-columns:1.4fr 1fr 1fr 1fr;gap:2rem;
+  }
+  .site-footer h3{
+    color:#fff;font-size:.98rem;margin-bottom:.8rem;font-weight:700;letter-spacing:.03em;
+  }
+  .site-footer p,.site-footer li,.site-footer a{font-size:.88rem;color:#a9c3d6}
+  .site-footer a:hover{color:#fff}
+  .site-footer ul{display:grid;gap:.42rem}
+  .footer-bottom{
+    border-top:1px solid rgba(255,255,255,.14);margin-top:2rem;padding-top:1.1rem;
+    display:flex;flex-wrap:wrap;gap:.8rem;justify-content:space-between;
+    font-size:.81rem;color:#8fadc2;
+  }
+  .footer-brand{display:flex;align-items:center;gap:.55rem;margin-bottom:.8rem;color:#fff;font-weight:800;font-size:1.1rem}
+
+  /* 浮动工具 */
+  .float-tools{
+    position:fixed;right:1rem;bottom:1.2rem;z-index:70;
+    display:flex;flex-direction:column;gap:.55rem;
+  }
+  .tool-btn{
+    width:46px;height:46px;border-radius:50%;border:1px solid var(--line);
+    background:#fff;color:var(--brand-deep);font-size:1rem;cursor:pointer;
+    display:grid;place-items:center;box-shadow:0 6px 18px rgba(18,59,94,.18);
+    transition:.2s ease;font-family:inherit;
+  }
+  .tool-btn:hover{background:var(--brand);color:#fff;border-color:var(--brand);transform:translateY(-2px)}
+  .tool-btn:focus-visible{outline:2px solid var(--accent);outline-offset:2px}
+  #backTop{display:none}
+  #backTop.show{display:grid}
+
+  /* Toast */
+  .toast{
+    position:fixed;left:50%;bottom:5.4rem;transform:translate(-50%,20px);
+    background:var(--brand-deep);color:#fff;padding:.6rem 1.2rem;border-radius:999px;
+    font-size:.88rem;opacity:0;pointer-events:none;transition:.28s ease;z-index:90;
+    box-shadow:0 10px 26px rgba(14,44,68,.35);
+  }
+  .toast.show{opacity:1;transform:translate(-50%,0)}
+
+  /* 收藏态 */
+  .fav-btn.faved{background:var(--accent);border-color:var(--accent);color:#2a1c02;font-weight:700}
+
+  @media (max-width:1024px){
+    .hero-inner{grid-template-columns:1fr;gap:1.8rem;padding:2.8rem 0 3rem}
+    .hero-visual{max-width:560px}
+    .grid-3{grid-template-columns:repeat(2,1fr)}
+    .film-grid{grid-template-columns:repeat(3,1fr)}
+    .stats-band{grid-template-columns:repeat(2,1fr)}
+    .footer-grid{grid-template-columns:1fr 1fr}
+    .feature-split{grid-template-columns:1fr}
+  }
+  @media (max-width:768px){
+    .nav-toggle{display:block}
+    .nav-list{
+      display:none;width:100%;flex-direction:column;align-items:stretch;
+      padding:.5rem 0 .8rem;gap:.15rem;
+    }
+    .nav-list.open{display:flex}
+    .nav-list a{padding:.6rem .8rem}
+    .grid-3,.grid-2{grid-template-columns:1fr}
+    .film-grid{grid-template-columns:repeat(2,1fr)}
+    section{padding:2.6rem 0}
+    .hero{padding-top:.2rem}
+    .cta-band{padding:2rem 1.2rem}
+    .article{padding:1.1rem 1.15rem}
+    .float-tools{right:.7rem;bottom:.9rem}
+    .footer-bottom{flex-direction:column;gap:.5rem}
+  }
+  @media (max-width:420px){
+    .film-grid{grid-template-columns:1fr}
+    .hero-stats{gap:1.2rem}
+    .logo{font-size:1.1rem}
+  }
+  @media (prefers-reduced-motion:reduce){
+    *{transition:none!important;animation:none!important;scroll-behavior:auto!important}
+  }
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+
+<header class="site-header">
+  <div class="wrap">
+    <nav class="nav-bar" aria-label="主导航">
+      <a class="logo" href="#top">
+        <span class="logo-mark" aria-hidden="true">金</span>
+        <span>金丽影院</span>
+      </a>
+      <button class="nav-toggle" id="navToggle" aria-expanded="false" aria-controls="navList">☰ 菜单</button>
+      <ul class="nav-list" id="navList">
+        <li><a href="#top" class="active">首页</a></li>
+        <li><a href="#features">平台特色</a></li>
+        <li><a href="#films">热播片单</a></li>
+        <li><a href="#guide">观影指南</a></li>
+        <li><a href="#faq">常见问题</a></li>
+        <li><a href="#join">加入我们</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<main id="top">
+
+  <section class="hero" aria-labelledby="hero-title">
+    <div class="wrap">
+      <div class="hero-inner">
+        <div>
+          <span class="hero-tag">高清在线 · 家庭观影</span>
+          <h1 id="hero-title">金丽影院在线观看，<em>把好电影带回家</em></h1>
+          <p class="lead">金丽影院在线观看平台汇聚院线佳片、经典修复与自制短剧，以清晰的画质、稳定的播放与细致的片单推荐，陪伴每一次居家观影时光。在这里，金丽影院高清影视不再需要复杂设置，打开即可观看。</p>
+          <div class="hero-actions">
+            <a class="btn btn-primary" href="#films">浏览热播片单</a>
+            <a class="btn btn-ghost" href="#features">了解平台特色</a>
+          </div>
+          <div class="hero-stats">
+            <div><strong>12,600+</strong><span>在线影片</span></div>
+            <div><strong>4K HDR</strong><span>超高清画质</span></div>
+            <div><strong>98.6%</strong><span>播放流畅度</span></div>
+          </div>
+        </div>
+        <div class="hero-visual">
+          <div class="screen">
+            <img src="https://images.unsplash.com/photo-1489599849927-2ee91cede3ba?auto=format&fit=crop&w=900&q=70" alt="金丽影院在线观看首页影院银幕与座椅场景" loading="eager" width="900" height="506">
+          </div>
+          <div class="meta">
+            <span><span class="dot" aria-hidden="true"></span>正在热映 · 金丽影院在线观看</span>
+            <span>今晚 20:00 更新</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="features" aria-labelledby="features-title">
+    <div class="wrap">
+      <div class="section-head">
+        <p class="kicker">Platform</p>
+        <h2 id="features-title">为什么选择金丽影院在线观看</h2>
+        <p>从片源更新、画质调校到播放体验，金丽影院在线观看平台围绕“看得清、找得到、看得舒适”打磨每一处细节，让金丽影院高清影视成为家庭日常的一部分。</p>
+      </div>
+      <div class="grid grid-3">
+        <article class="card">
+          <span class="badge">片源</span>
+          <h3>新片与经典同频上线</h3>
+          <p>院线下档后优先上架，同时持续修复上世纪胶片经典。金丽影院在线观看的片单兼顾热门新作与影史口碑作品，栏目按题材、年代与地区清晰归类，找片路径更短。</p>
+        </article>
+        <article class="card">
+          <span class="badge">画质</span>
+          <h3>自适应高清播放</h3>
+          <p>根据网络状况在 720P 至 4K HDR 之间平滑切换，弱网也不易卡顿。金丽影院在线观看采用轻量解码方案，低配设备同样能获得清晰的观影画面。</p>
+        </article>
+        <article class="card">
+          <span class="badge">推荐</span>
+          <h3>人工与算法双推荐</h3>
+          <p>编辑部每周撰写片单与看点解析，算法则依据你的观看记录做个性化补充。金丽影院在线观看希望每一次打开首页，都能发现一部想看的电影。</p>
+        </article>
+      </div>
+
+      <div class="feature-split" style="margin-top:2.8rem">
+        <img src="https://images.unsplash.com/photo-1574375927938-d5a98e8ffe85?auto=format&fit=crop&w=900&q=70" alt="金丽影院在线观看播放控制与观影界面演示" loading="lazy" width="900" height="600">
+        <div>
+          <h2 style="font-size:clamp(1.3rem,2.5vw,1.7rem);color:var(--brand-deep)">金丽影院在线观看的观影体验细节</h2>
+          <p style="margin-top:.7rem;color:var(--ink-soft)">我们相信“顺手”本身就是体验的一部分。金丽影院在线观看在设计播放页时，减少无关弹窗与干扰元素，把控制权交还给观众，让字幕、音轨、清晰度的调整都只需一次点击。</p>
+          <ul class="feature-list">
+            <li><span class="tick" aria-hidden="true">✓</span><span><b>无干扰播放：</b>播放页仅保留必要控件，支持一键沉浸模式。</span></li>
+            <li><span class="tick" aria-hidden="true">✓</span><span><b>多音轨与字幕：</b>国产片、译制片可按习惯切换，字幕字号可调。</span></li>
+            <li><span class="tick" aria-hidden="true">✓</span><span><b>跨端续播：</b>手机看到一半，回家在电视上继续，进度自动同步。</span></li>
+            <li><span class="tick" aria-hidden="true">✓</span><span><b>片单收藏：</b>把想看的内容加入收藏夹，金丽影院在线观看会提醒更新。</span></li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="films" class="alt-bg" aria-labelledby="films-title">
+    <div class="wrap">
+      <div class="section-head">
+        <p class="kicker">Now Showing</p>
+        <h2 id="films-title">金丽影院在线观看热播片单</h2>
+        <p>本周金丽影院在线观看更新的影片涵盖悬疑、剧情、纪录片与合家欢动画。可按类型筛选，也可以在搜索框内输入片名快速定位。</p>
+      </div>
+
+      <div class="search-box">
+        <label class="sr-only" for="filmSearch">搜索片名</label>
+        <input id="filmSearch" type="search" placeholder="输入片名或关键词，如“海岸”" autocomplete="off">
+        <button class="btn btn-primary" type="button" id="searchBtn">搜索</button>
+      </div>
+
+      <div class="filter-bar" role="group" aria-label="影片类型筛选">
+        <button class="chip active" data-filter="all" type="button">全部</button>
+        <button class="chip" data-filter="悬疑" type="button">悬疑</button>
+        <button class="chip" data-filter="剧情" type="button">剧情</button>
+        <button class="chip" data-filter="纪录" type="button">纪录</button>
+        <button class="chip" data-filter="动画" type="button">动画</button>
+      </div>
+
+      <div class="grid film-grid" id="filmGrid">
+        <article class="film" data-type="悬疑" data-name="雾港来信">
+          <div class="thumb"><img src="https://images.unsplash.com/photo-1517604931442-7e0c8ed2963c?auto=format&fit=crop&w=600&q=70" alt="悬疑影片雾港来信金丽影院在线观看海报风格画面" loading="lazy" width="600" height="800"></div>
+          <div class="body">
+            <h3>雾港来信</h3>
+            <p>一封信牵出港口旧案，悬疑节奏层层推进。</p>
+            <div class="row"><span>悬疑 · 2026</span><span class="score">9.1</span></div>
+          </div>
+        </article>
+        <article class="film" data-type="剧情" data-name="长夏未央">
+          <div class="thumb"><img src="https://images.unsplash.com/photo-1440404653325-ab127d49abc1?auto=format&fit=crop&w=600&q=70" alt="剧情片长夏未央金丽影院在线观看剧照画面" loading="lazy" width="600" height="800"></div>
+          <div class="body">
+            <h3>长夏未央</h3>
+            <p>小城三个家庭的十年，细腻刻画普通人的选择。</p>
+            <div class="row"><span>剧情 · 2025</span><span class="score">8.8</span></div>
+          </div>
+        </article>
+        <article class="film" data-type="纪录" data-name="海岸线以北">
+          <div class="thumb"><img src="https://images.unsplash.com/photo-1500534623283-312aade485b7?auto=format&fit=crop&w=600&q=70" alt="纪录片海岸线以北方金丽影院在线观看自然画面" loading="lazy" width="600" height="800"></div>
+          <div class="body">
+            <h3>海岸线以北</h3>
+            <p>跟随渔民与候鸟，记录一条海岸的四季变化。</p>
+            <div class="row"><span>纪录 · 2026</span><span class="score">9.3</span></div>
+          </div>
+        </article>
+        <article class="film" data-type="动画" data-name="云端邮差">
+          <div class="thumb"><img src="https://images.unsplash.com/photo-1536440136628-849c177e76a1?auto=format&fit=crop&w=600&q=70" alt="动画片云端邮差金丽影院在线观看海报画面" loading="lazy" width="600" height="800"></div>
+          <div class="body">
+            <h3>云端邮差</h3>
+            <p>会飞的邮差把思念送到云上小镇，适合亲子共看。</p>
+            <div class="row"><span>动画 · 2025</span><span class="score">8.6</span></div>
+          </div>
+        </article>
+        <article class="film" data-type="悬疑" data-name="第七个座位">
+          <div class="thumb"><img src="https://images.unsplash.com/photo-1478720568477-152d9b164e26?auto=format&fit=crop&w=600&q=70" alt="悬疑片第七个座位金丽影院在线观看影厅画面" loading="lazy" width="600" height="800"></div>
+          <div class="body">
+            <h3>第七个座位</h3>
+            <p>深夜影院的第七排，总有一位观众不为看电影而来。</p>
+            <div class="row"><span>悬疑 · 2026</span><span class="score">8.9</span></div>
+          </div>
+        </article>
+        <article class="film" data-type="剧情" data-name="春分之后">
+          <div class="thumb"><img src="https://images.unsplash.com/photo-1470229722913-7c0e2dbbafd3?auto=format&fit=crop&w=600&q=70" alt="剧情片春分之后金丽影院在线观看人物场景" loading="lazy" width="600" height="800"></div>
+          <div class="body">
+            <h3>春分之后</h3>
+            <p>一支解散多年的乐队，在春分这天重新排练。</p>
+            <div class="row"><span>剧情 · 2025</span><span class="score">8.4</span></div>
+          </div>
+        </article>
+        <article class="film" data-type="纪录" data-name="手艺人的四季">
+          <div class="thumb"><img src="https://images.unsplash.com/photo-1452587925148-ce544e77e70d?auto=format&fit=crop&w=600&q=70" alt="纪录片手艺人的四季金丽影院在线观看手作文艺画面" loading="lazy" width="600" height="800"></div>
+          <div class="body">
+            <h3>手艺人的四季</h3>
+            <p>木作、织染与陶艺，记录双手与时间的对话。</p>
+            <div class="row"><span>纪录 · 2026</span><span class="score">9.0</span></div>
+          </div>
+        </article>
+        <article class="film" data-type="动画" data-name="星尘小镇">
+          <div class="thumb"><img src="https://images.unsplash.com/photo-1512070679279-8988d32161be?auto=format&fit=crop&w=600&q=70" alt="动画片星尘小镇金丽影院在线观看星空画面" loading="lazy" width="600" height="800"></div>
+          <div class="body">
+            <h3>星尘小镇</h3>
+            <p>每逢流星夜，小镇的路灯会带人回到想去的地方。</p>
+            <div class="row"><span>动画 · 2026</span><span class="score">8.7</span></div>
+          </div>
+        </article>
+      </div>
+      <p class="empty-tip" id="emptyTip">没有找到匹配的影片，换个关键词试试，或点击“全部”查看金丽影院在线观看完整片单。</p>
+    </div>
+  </section>
+
+  <section id="guide" aria-labelledby="guide-title">
+    <div class="wrap">
+      <div class="section-head">
+        <p class="kicker">Guide</p>
+        <h2 id="guide-title">金丽影院在线观看观影指南</h2>
+        <p>初次使用金丽影院在线观看平台，可以从这几篇文章开始，快速了解片单结构、播放设置与使用技巧。</p>
+      </div>
+
+      <div class="article-list">
+        <article class="article">
+          <h3>如何高效使用金丽影院在线观看的片单</h3>
+          <p>首页片单分为“新上架”“编辑推荐”“高分经典”三条主线。新上架适合追新，编辑推荐由内容团队每周更新并附看点解析，高分经典则按年份与评分整理。金丽影院在线观看建议先把感兴趣的内容加入收藏，再按主题批量观看，能明显减少挑片时间。</p>
+          <div class="foot">
+            <span>2026-11-28</span><span>阅读约 4 分钟</span>
+            <button class="like-btn" type="button" data-count="126">有帮助 126</button>
+            <button class="like-btn fav-btn" type="button">收藏这篇</button>
+          </div>
+        </article>
+        <article class="article">
+          <h3>金丽影院高清影视的画质与音轨设置建议</h3>
+          <p>电视端建议选择“自动 4K”，投影设备可锁定 1080P 以降低解码压力；无线网络环境下，若出现缓冲，可手动切换至 720P。金丽影院在线观看的字幕支持字号与背景调节，夜间观看建议开启低亮度模式，减少视觉疲劳。</p>
+          <div class="foot">
+            <span>2026-11-20</span><span>阅读约 5 分钟</span>
+            <button class="like-btn" type="button" data-count="94">有帮助 94</button>
+            <button class="like-btn fav-btn" type="button">收藏这篇</button>
+          </div>
+        </article>
+        <article class="article">
+          <h3>从金丽影院在线观看认识国产纪录片的表达</h3>
+          <p>近年国产纪录片在题材与镜头上都更贴近日常。金丽影院在线观看的纪录片专区收录了自然、人文与手艺三个方向的作品，画面克制、叙事耐心。观看时不妨留意声音设计——环境声往往比旁白承担了更多的情绪表达。</p>
+          <div class="foot">
+            <span>2026-11-12</span><span>阅读约 6 分钟</span>
+            <button class="like-btn" type="button" data-count="71">有帮助 71</button>
+            <button class="like-btn fav-btn" type="button">收藏这篇</button>
+          </div>
+        </article>
+      </div>
+
+      <div class="stats-band" style="margin-top:2.6rem" aria-label="平台数据概览">
+        <div><strong>12,600+</strong><span>影片总量</span></div>
+        <div><strong>860+</strong><span>纪录片专藏</span></div>
+        <div><strong>4K</strong><span>超高清画质</span></div>
+        <div><strong>24h</strong><span>客服响应</span></div>
+      </div>
+    </div>
+  </section>
+
+  <section id="faq" class="alt-bg" aria-labelledby="faq-title">
+    <div class="wrap">
+      <div class="section-head">
+        <p class="kicker">FAQ</p>
+        <h2 id="faq-title">金丽影院在线观看常见问题</h2>
+        <p>关于账号、播放与内容更新，这里整理了金丽影院在线观看用户最常询问的问题。</p>
+      </div>
+
+      <div class="faq-item">
+        <button class="faq-q" type="button" aria-expanded="false">金丽影院在线观看需要安装客户端吗？<span class="mark" aria-hidden="true">＋</span></button>
+        <div class="faq-a"><p>不需要。金丽影院在线观看支持浏览器直接播放，手机、平板、电脑均可访问。如需在电视上观看，可使用投屏功能，或安装官方电视版客户端获得更稳定的 4K 解码体验。</p></div>
+      </div>
+      <div class="faq-item">
+        <button class="faq-q" type="button" aria-expanded="false">为什么同一部影片的清晰度不同？<span class="mark" aria-hidden="true">＋</span></button>
+        <div class="faq-a"><p>清晰度受片源修复程度与设备解码能力影响。金丽影院在线观看会在播放页标注可用清晰度上限，老旧胶片修复作品通常提供 1080P，新上架影片可达到 4K HDR。</p></div>
+      </div>
+      <div class="faq-item">
+        <button class="faq-q" type="button" aria-expanded="false">收藏的内容会在哪里显示？<span class="mark" aria-hidden="true">＋</span></button>
+        <div class="faq-a"><p>登录后，收藏的影片与文章会同步到“我的收藏”，多端可见。未登录状态下收藏仅保存在当前浏览器，清理缓存后可能丢失。</p></div>
+      </div>
+      <div class="faq-item">
+        <button class="faq-q" type="button" aria-expanded="false">金丽影院在线观看多久更新一次片单？<span class="mark" aria-hidden="true">＋</span></button>
+        <div class="faq-a"><p>新片通常在工作日更新，编辑推荐片单每周一更新，纪录片专区每月补充一次。具体更新预告可在首页“即将上线”位置查看。</p></div>
+      </div>
+      <div class="faq-item">
+        <button class="faq-q" type="button" aria-expanded="false">播放时出现卡顿怎么处理？<span class="mark" aria-hidden="true">＋</span></button>
+        <div class="faq-a"><p>可先在播放器右下角手动降低清晰度，或切换至“流畅模式”。若仍持续卡顿，建议检查网络带宽，无线环境下尽量靠近路由器，必要时改用有线连接。</p></div>
+      </div>
+    </div>
+  </section>
+
+  <section id="join" aria-labelledby="join-title">
+    <div class="wrap">
+      <div class="cta-band">
+        <h2 id="join-title">把金丽影院在线观看放进你的收藏夹</h2>
+        <p>无论是周末的合家欢时光，还是深夜独自看一部老电影，金丽影院在线观看都希望成为那个顺手打开的选择。加入我们，第一时间收到新片与片单更新的提醒。</p>
+        <div class="hero-actions" style="justify-content:center">
+          <button class="btn btn-primary" type="button" id="favSite">收藏本站</button>
+          <button class="btn btn-ghost" type="button" id="copyLink">复制网站链接</button>
+        </div>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer class="site-footer">
+  <div class="wrap">
+    <div class="footer-grid">
+      <div>
+        <div class="footer-brand"><span class="logo-mark" aria-hidden="true">金</span>金丽影院</div>
+        <p>金丽影院在线观看，专注高清影视的在线观看体验，提供片单推荐、观影指南与稳定的播放服务，让好内容更容易被看见。</p>
+      </div>
+      <div>
+        <h3>快速导航</h3>
+        <ul>
+          <li><a href="#features">平台特色</a></li>
+          <li><a href="#films">热播片单</a></li>
+          <li><a href="#guide">观影指南</a></li>
+          <li><a href="#faq">常见问题</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>内容方向</h3>
+        <ul>
+          <li><a href="#films">悬疑推理</a></li>
+          <li><a href="#films">剧情佳作</a></li>
+          <li><a href="#films">自然纪录</a></li>
+          <li><a href="#films">合家欢动画</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>联系我们</h3>
+        <ul>
+          <li>邮箱：service@jinli-cinema.example.com</li>
+          <li>服务时间：每日 9:00 - 22:00</li>
+          <li><a href="#join">合作与投稿</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© 2026 金丽影院在线观看 · 保留所有权利</span>
+      <span>本站内容用于观影信息展示，尊重版权，支持正版</span>
+    </div>
+  </div>
+</footer>
+
+<div class="float-tools">
+  <button class="tool-btn" type="button" id="shareBtn" title="分享本站" aria-label="分享本站">↗</button>
+  <button class="tool-btn" type="button" id="backTop" title="回到顶部" aria-label="回到顶部">↑</button>
+</div>
+
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<script>
+(function(){
+  var toastEl = document.getElementById('toast');
+  var toastTimer = null;
+  function showToast(msg){
+    toastEl.textContent = msg;
+    toastEl.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toastEl.classList.remove('show'); }, 2000);
+  }
+
+  /* 移动端导航折叠 */
+  var navToggle = document.getElementById('navToggle');
+  var navList = document.getElementById('navList');
+  navToggle.addEventListener('click', function(){
+    var open = navList.classList.toggle('open');
+    navToggle.setAttribute('aria-expanded', open ? 'true' : 'false');
+    navToggle.textContent = open ? '✕ 关闭' : '☰ 菜单';
+  });
+  navList.addEventListener('click', function(e){
+    if(e.target.tagName === 'A' && window.innerWidth <= 768){
+      navList.classList.remove('open');
+      navToggle.setAttribute('aria-expanded','false');
+      navToggle.textContent = '☰ 菜单';
+    }
+  });
+
+  /* 导航高亮 */
+  var navLinks = navList.querySelectorAll('a');
+  navLinks.forEach(function(link){
+    link.addEventListener('click', function(){
+      navLinks.forEach(function(l){ l.classList.remove('active'); });
+      link.classList.add('active');
+    });
+  });
+
+  /* 影片筛选 */
+  var chips = document.querySelectorAll('.chip');
+  var films = Array.prototype.slice.call(document.querySelectorAll('#filmGrid .film'));
+  var emptyTip = document.getElementById('emptyTip');
+  var searchInput = document.getElementById('filmSearch');
+  var currentFilter = 'all';
+
+  function applyFilter(){
+    var q = searchInput.value.trim().toLowerCase();
+    var visible = 0;
+    films.forEach(function(film){
+      var type = film.getAttribute('data-type');
+      var name = (film.getAttribute('data-name') || '').toLowerCase();
+      var text = film.textContent.toLowerCase();
+      var typeOk = (currentFilter === 'all') || (type === currentFilter);
+      var searchOk = !q || name.indexOf(q) !== -1 || text.indexOf(q) !== -1;
+      var show = typeOk && searchOk;
+      film.style.display = show ? '' : 'none';
+      if(show) visible++;
+    });
+    emptyTip.style.display = visible === 0 ? 'block' : 'none';
+    return visible;
+  }
+
+  chips.forEach(function(chip){
+    chip.addEventListener('click', function(){
+      chips.forEach(function(c){ c.classList.remove('active'); });
+      chip.classList.add('active');
+      currentFilter = chip.getAttribute('data-filter');
+      applyFilter();
+    });
+  });
+
+  searchInput.addEventListener('input', applyFilter);
+  document.getElementById('searchBtn').addEventListener('click', function(){
+    var n = applyFilter();
+    showToast(n > 0 ? '找到 ' + n + ' 部相关影片' : '没有匹配影片，试试其他关键词');
+  });
+  searchInput.addEventListener('keydown', function(e){
+    if(e.key === 'Enter'){
+      e.preventDefault();
+      var n = applyFilter();
+      showToast(n > 0 ? '找到 ' + n + ' 部相关影片' : '没有匹配影片，试试其他关键词');
+    }
+  });
+
+  /* 点赞 */
+  document.querySelectorAll('.like-btn[data-count]').forEach(function(btn){
+    var base = parseInt(btn.getAttribute('data-count'), 10);
+    btn.addEventListener('click', function(){
+      var liked = btn.classList.toggle('liked');
+      var now = liked ? base + 1 : base;
+      btn.textContent = (liked ? '已点赞 ' : '有帮助 ') + now;
+      showToast(liked ? '感谢你的反馈' : '已取消点赞');
+    });
+  });
+
+  /* 收藏文章 */
+  document.querySelectorAll('.fav-btn').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var faved = btn.classList.toggle('faved');
+      btn.textContent = faved ? '已收藏' : '收藏这篇';
+      showToast(faved ? '已加入收藏夹' : '已取消收藏');
+    });
+  });
+
+  /* FAQ 折叠 */
+  document.querySelectorAll('.faq-q').forEach(function(q){
+    q.addEventListener('click', function(){
+      var item = q.parentElement;
+      var open = item.classList.toggle('open');
+      q.setAttribute('aria-expanded', open ? 'true' : 'false');
+    });
+  });
+
+  /* 收藏本站 */
+  document.getElementById('favSite').addEventListener('click', function(){
+    showToast('请按 Ctrl+D（Mac 为 ⌘+D）收藏本站');
+  });
+
+  /* 复制链接 */
+  document.getElementById('copyLink').addEventListener('click', function(){
+    var url = window.location.href;
+    function done(){ showToast('链接已复制，欢迎分享'); }
+    if(navigator.clipboard && navigator.clipboard.writeText){
+      navigator.clipboard.writeText(url).then(done).catch(function(){ showToast('复制失败，请手动复制地址栏链接'); });
+    } else {
+      var ta = document.createElement('textarea');
+      ta.value = url;
+      document.body.appendChild(ta);
+      ta.select();
+      try { document.execCommand('copy'); done(); }
+      catch(e){ showToast('复制失败，请手动复制地址栏链接'); }
+      document.body.removeChild(ta);
+    }
+  });
+
+  /* 分享 */
+  document.getElementById('shareBtn').addEventListener('click', function(){
+    var data = { title: document.title, text: '金丽影院在线观看，高清影视随手可看', url: window.location.href };
+    if(navigator.share){
+      navigator.share(data).catch(function(){});
+    } else {
+      showToast('可点击“复制网站链接”后分享给朋友');
+    }
+  });
+
+  /* 回到顶部 */
+  var backTop = document.getElementById('backTop');
+  window.addEventListener('scroll', function(){
+    if(window.scrollY > 480){ backTop.classList.add('show'); }
+    else { backTop.classList.remove('show'); }
+  }, { passive: true });
+  backTop.addEventListener('click', function(){
+    window.scrollTo({ top: 0, behavior: 'smooth' });
+  });
+})();
+</script>
+</body>
+</html>
