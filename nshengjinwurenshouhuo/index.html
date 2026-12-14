@@ -1,0 +1,710 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>女生进无人售货店_深夜女孩购物体验_无人零售安全指南</title>
+<meta name="description" content="关注女生进无人售货店的真实体验，分享深夜购物动线、隐私保护、自助结算与安全提醒，为女孩们提供实用而从容的无人零售指南。">
+<meta name="keywords" content="女生进无人售货店,无人零售,深夜购物,隐私保护,自助结算,安全指南">
+<meta name="theme-color" content="#2f3b52">
+<link rel="canonical" href="https://www.nightgalshop.example/">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "WebSite",
+  "name": "夜屿无人零售",
+  "alternateName": "女生进无人售货店",
+  "url": "https://www.nightgalshop.example/",
+  "description": "夜屿无人零售专注女生进无人售货店的体验观察，提供深夜购物动线、隐私保护与自助结算指南。",
+  "inLanguage": "zh-CN",
+  "publisher": {
+    "@type": "Organization",
+    "name": "夜屿无人零售",
+    "logo": "https://www.nightgalshop.example/logo.png"
+  }
+}
+</script>
+<style>
+  :root{
+    --ink:#1d2536;
+    --ink-soft:#46536b;
+    --brand:#3b5a80;
+    --brand-deep:#243a56;
+    --accent:#e0776a;
+    --accent-soft:#f4d6d0;
+    --mint:#7fae9d;
+    --mint-soft:#dcebe5;
+    --paper:#f5f7fb;
+    --card:#ffffff;
+    --line:#dbe2ee;
+    --shadow:0 18px 40px rgba(36,58,86,.12);
+    --radius:18px;
+  }
+  *{box-sizing:border-box}
+  html{scroll-behavior:smooth}
+  body{
+    margin:0;
+    font-family:"PingFang SC","Hiragino Sans GB","Microsoft YaHei",system-ui,sans-serif;
+    color:var(--ink);
+    background:var(--paper);
+    line-height:1.8;
+    -webkit-font-smoothing:antialiased;
+  }
+  img{max-width:100%;height:auto;display:block}
+  a{color:var(--brand);text-decoration:none}
+  a:hover{color:var(--accent)}
+  a:focus-visible,button:focus-visible,input:focus-visible,summary:focus-visible{
+    outline:3px solid var(--accent);
+    outline-offset:3px;
+    border-radius:6px;
+  }
+  .wrap{width:100%;max-width:1180px;margin:0 auto;padding:0 clamp(16px,4vw,40px)}
+  .skip{position:absolute;left:-9999px;top:0;background:var(--brand-deep);color:#fff;padding:10px 18px;z-index:99}
+  .skip:focus{left:12px;top:12px}
+
+  /* header */
+  header.site{
+    position:sticky;top:0;z-index:50;
+    background:rgba(245,247,251,.92);
+    backdrop-filter:blur(10px);
+    border-bottom:1px solid var(--line);
+  }
+  .bar{display:flex;align-items:center;justify-content:space-between;gap:16px;height:70px}
+  .logo{display:flex;align-items:center;gap:10px;font-weight:800;font-size:1.15rem;letter-spacing:.05em;color:var(--brand-deep)}
+  .logo .dot{width:12px;height:12px;border-radius:50%;background:var(--accent);box-shadow:0 0 0 4px var(--accent-soft)}
+  nav.main ul{display:flex;gap:clamp(10px,2vw,26px);list-style:none;margin:0;padding:0;font-size:.95rem}
+  nav.main a{color:var(--ink-soft);padding:6px 2px;border-bottom:2px solid transparent;transition:.25s}
+  nav.main a:hover{border-bottom-color:var(--accent);color:var(--brand-deep)}
+  .menu-btn{display:none;background:var(--brand-deep);color:#fff;border:none;border-radius:10px;padding:8px 14px;font-size:.9rem;cursor:pointer}
+  .menu-btn:hover{background:var(--brand)}
+
+  /* hero */
+  .hero{
+    position:relative;
+    padding:clamp(44px,8vw,90px) 0 clamp(38px,6vw,70px);
+    background:linear-gradient(140deg,#243a56 0%,#3b5a80 55%,#557398 100%);
+    color:#eef3fa;
+    overflow:hidden;
+  }
+  .hero::after{
+    content:"";position:absolute;inset:auto -10% -40% auto;width:520px;height:520px;
+    background:radial-gradient(circle at center,rgba(224,119,106,.45),transparent 65%);
+    pointer-events:none;
+  }
+  .hero-grid{display:grid;grid-template-columns:1.15fr .85fr;gap:clamp(24px,4vw,56px);align-items:center;position:relative;z-index:1}
+  .hero h1{font-size:clamp(1.7rem,4.2vw,2.9rem);line-height:1.35;margin:0 0 18px;letter-spacing:.02em}
+  .hero h1 em{font-style:normal;color:#f6c9bf}
+  .hero p{color:#d6e0ee;font-size:clamp(.95rem,1.5vw,1.08rem);margin:0 0 26px;max-width:34em}
+  .hero-tags{display:flex;flex-wrap:wrap;gap:10px;margin:0 0 30px;padding:0;list-style:none}
+  .hero-tags li{background:rgba(255,255,255,.13);border:1px solid rgba(255,255,255,.28);border-radius:999px;padding:5px 15px;font-size:.85rem}
+  .cta{display:inline-flex;align-items:center;gap:8px;background:var(--accent);color:#fff;font-weight:700;padding:13px 26px;border-radius:999px;border:none;cursor:pointer;font-size:1rem;transition:.25s;box-shadow:0 10px 24px rgba(224,119,106,.35)}
+  .cta:hover{background:#cf6455;color:#fff;transform:translateY(-2px)}
+  .hero-art{
+    background:rgba(255,255,255,.1);
+    border:1px solid rgba(255,255,255,.25);
+    border-radius:var(--radius);
+    padding:22px;
+    display:grid;gap:14px;
+    font-size:.88rem;color:#e3ebf6;
+  }
+  .hero-art .row{display:flex;justify-content:space-between;align-items:center;gap:12px}
+  .hero-art .row span:last-child{color:#f6c9bf;font-weight:700}
+  .hero-art .bar-mini{height:7px;border-radius:99px;background:rgba(255,255,255,.2);overflow:hidden}
+  .hero-art .bar-mini i{display:block;height:100%;background:#f6c9bf;border-radius:99px}
+
+  /* sections */
+  section{padding:clamp(46px,7vw,84px) 0}
+  .sec-head{max-width:720px;margin-bottom:clamp(24px,4vw,44px)}
+  .kicker{display:inline-block;font-size:.8rem;font-weight:700;letter-spacing:.22em;color:var(--accent);text-transform:uppercase;margin-bottom:10px}
+  h2{font-size:clamp(1.35rem,2.8vw,1.95rem);margin:0 0 12px;line-height:1.4;color:var(--brand-deep)}
+  h3{font-size:clamp(1.05rem,2vw,1.2rem);margin:0 0 8px;color:var(--brand-deep)}
+  .lead{color:var(--ink-soft);margin:0}
+  .panel{background:var(--card);border:1px solid var(--line);border-radius:var(--radius);box-shadow:var(--shadow)}
+
+  /* intro cards */
+  .grid-3{display:grid;grid-template-columns:repeat(3,1fr);gap:clamp(16px,2.5vw,26px)}
+  .card{
+    background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+    padding:clamp(20px,3vw,30px);transition:transform .28s ease,box-shadow .28s ease,border-color .28s;
+  }
+  .card:hover{transform:translateY(-5px);box-shadow:var(--shadow);border-color:#c3d2e4}
+  .card p{color:var(--ink-soft);margin:0;font-size:.95rem}
+  .num{display:inline-flex;width:38px;height:38px;align-items:center;justify-content:center;border-radius:12px;background:var(--mint-soft);color:#2f6b58;font-weight:800;margin-bottom:14px}
+
+  /* scene timeline */
+  .timeline{list-style:none;margin:0;padding:0;display:grid;gap:clamp(14px,2.4vw,22px)}
+  .tl-item{display:grid;grid-template-columns:auto 1fr;gap:clamp(14px,2.5vw,24px);align-items:start;background:var(--card);border:1px solid var(--line);border-radius:var(--radius);padding:clamp(18px,2.6vw,26px);transition:.25s}
+  .tl-item:hover{border-color:#c3d2e4;box-shadow:var(--shadow)}
+  .tl-time{background:var(--brand-deep);color:#fff;border-radius:12px;padding:8px 14px;font-weight:700;font-size:.9rem;white-space:nowrap}
+  .tl-item p{margin:0;color:var(--ink-soft);font-size:.95rem}
+
+  /* filter + search */
+  .toolbar{display:flex;flex-wrap:wrap;gap:12px;align-items:center;margin-bottom:26px}
+  .search-box{flex:1 1 260px;display:flex;align-items:center;background:#fff;border:1px solid var(--line);border-radius:999px;padding:6px 8px 6px 18px;box-shadow:var(--shadow)}
+  .search-box input{flex:1;border:none;background:transparent;font-size:.95rem;padding:8px 6px;color:var(--ink);min-width:0}
+  .search-box input:focus{outline:none}
+  .search-box button{border:none;background:var(--brand);color:#fff;border-radius:999px;padding:9px 18px;font-size:.9rem;cursor:pointer;transition:.25s}
+  .search-box button:hover{background:var(--brand-deep)}
+  .chips{display:flex;flex-wrap:wrap;gap:9px;list-style:none;margin:0;padding:0}
+  .chip{border:1px solid var(--line);background:#fff;color:var(--ink-soft);border-radius:999px;padding:7px 16px;font-size:.88rem;cursor:pointer;transition:.22s}
+  .chip:hover{border-color:var(--brand);color:var(--brand)}
+  .chip[aria-pressed="true"]{background:var(--brand-deep);border-color:var(--brand-deep);color:#fff}
+  .result-note{font-size:.88rem;color:var(--ink-soft);margin-bottom:18px}
+  .guides{display:grid;grid-template-columns:repeat(3,1fr);gap:clamp(16px,2.5vw,24px)}
+  .guide{display:flex;flex-direction:column;overflow:hidden;background:var(--card);border:1px solid var(--line);border-radius:var(--radius);transition:transform .28s,box-shadow .28s}
+  .guide:hover{transform:translateY(-5px);box-shadow:var(--shadow)}
+  .guide img{aspect-ratio:16/10;object-fit:cover;width:100%}
+  .guide-body{padding:18px 20px 22px;display:flex;flex-direction:column;gap:10px;flex:1}
+  .guide-body h3{margin:0;font-size:1.02rem}
+  .guide-body p{margin:0;font-size:.9rem;color:var(--ink-soft);flex:1}
+  .guide-meta{display:flex;align-items:center;justify-content:space-between;gap:10px;font-size:.82rem;color:var(--ink-soft)}
+  .tag{background:var(--mint-soft);color:#2f6b58;border-radius:999px;padding:3px 11px;font-size:.78rem}
+  .empty{grid-column:1/-1;text-align:center;color:var(--ink-soft);padding:40px 10px;background:var(--card);border:1px dashed var(--line);border-radius:var(--radius)}
+
+  /* FAQ */
+  .faq{display:grid;gap:14px;max-width:900px}
+  details.q{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:4px 22px;transition:.25s}
+  details.q[open]{border-color:#b9cbe0;box-shadow:var(--shadow)}
+  details.q summary{cursor:pointer;list-style:none;padding:16px 0;font-weight:700;color:var(--brand-deep);display:flex;justify-content:space-between;gap:14px;align-items:center}
+  details.q summary::-webkit-details-marker{display:none}
+  details.q summary::after{content:"+";font-size:1.3rem;color:var(--accent);font-weight:400;transition:.25s}
+  details.q[open] summary::after{transform:rotate(45deg)}
+  details.q p{margin:0 0 18px;color:var(--ink-soft);font-size:.95rem}
+
+  /* stats / voices */
+  .voices{display:grid;grid-template-columns:repeat(3,1fr);gap:clamp(16px,2.5vw,24px)}
+  .voice{background:linear-gradient(160deg,#fff, #eef3f9);border:1px solid var(--line);border-radius:var(--radius);padding:24px;transition:.25s}
+  .voice:hover{transform:translateY(-4px);box-shadow:var(--shadow)}
+  .voice blockquote{margin:0 0 16px;color:var(--ink-soft);font-size:.95rem;border-left:3px solid var(--accent-soft);padding-left:14px}
+  .who{font-weight:700;font-size:.88rem;color:var(--brand-deep)}
+  .who span{font-weight:400;color:var(--ink-soft);margin-left:6px}
+
+  /* interaction block */
+  .interact{background:var(--brand-deep);color:#e9f0f8;border-radius:var(--radius);padding:clamp(26px,4vw,44px);display:grid;grid-template-columns:1.1fr .9fr;gap:clamp(22px,4vw,44px);align-items:center}
+  .interact h2{color:#fff}
+  .interact p{color:#c8d6e6;margin:0 0 18px;font-size:.96rem}
+  .actions{display:flex;flex-wrap:wrap;gap:12px}
+  .btn{display:inline-flex;align-items:center;gap:8px;border-radius:999px;padding:11px 22px;font-size:.93rem;font-weight:600;cursor:pointer;border:1px solid rgba(255,255,255,.35);background:transparent;color:#fff;transition:.25s}
+  .btn:hover{background:rgba(255,255,255,.14)}
+  .btn.primary{background:var(--accent);border-color:var(--accent)}
+  .btn.primary:hover{background:#cf6455}
+  .btn[aria-pressed="true"]{background:#fff;color:var(--brand-deep);border-color:#fff}
+  .feedback{font-size:.85rem;color:#f6c9bf;min-height:1.4em;margin-top:12px}
+  .mini-form{background:rgba(255,255,255,.08);border:1px solid rgba(255,255,255,.22);border-radius:14px;padding:20px;display:grid;gap:12px}
+  .mini-form label{font-size:.85rem;color:#d4e0ee}
+  .mini-form input,.mini-form select{width:100%;border-radius:10px;border:1px solid rgba(255,255,255,.3);background:rgba(255,255,255,.94);color:var(--ink);padding:10px 12px;font-size:.92rem;font-family:inherit}
+  .mini-form button{border:none;background:var(--mint);color:#0f2a22;font-weight:700;border-radius:10px;padding:11px;cursor:pointer;transition:.25s}
+  .mini-form button:hover{background:#99c4b2}
+
+  /* footer */
+  footer.site{background:#1b2a3d;color:#b9c8da;padding:clamp(40px,6vw,64px) 0 30px;font-size:.9rem}
+  .foot-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr;gap:clamp(22px,4vw,44px);margin-bottom:34px}
+  footer.site h3{color:#fff;font-size:1rem;margin:0 0 12px}
+  footer.site ul{list-style:none;margin:0;padding:0;display:grid;gap:8px}
+  footer.site a{color:#c3d2e4}
+  footer.site a:hover{color:#f6c9bf}
+  .foot-bottom{border-top:1px solid rgba(255,255,255,.14);padding-top:20px;display:flex;flex-wrap:wrap;justify-content:space-between;gap:10px;font-size:.82rem;color:#8ea2bb}
+  #toTop{position:fixed;right:18px;bottom:18px;z-index:60;border:none;background:var(--brand-deep);color:#fff;width:46px;height:46px;border-radius:50%;font-size:1.1rem;cursor:pointer;box-shadow:var(--shadow);opacity:0;pointer-events:none;transition:.3s}
+  #toTop.show{opacity:1;pointer-events:auto}
+  #toTop:hover{background:var(--accent)}
+  .toast{position:fixed;left:50%;bottom:30px;transform:translate(-50%,20px);background:#20303f;color:#fff;padding:12px 22px;border-radius:999px;font-size:.9rem;opacity:0;pointer-events:none;transition:.3s;z-index:80;box-shadow:var(--shadow)}
+  .toast.show{opacity:1;transform:translate(-50%,0)}
+
+  @media (max-width:1024px){
+    .grid-3,.guides,.voices{grid-template-columns:repeat(2,1fr)}
+    .hero-grid{grid-template-columns:1fr}
+    .interact{grid-template-columns:1fr}
+    .foot-grid{grid-template-columns:1fr 1fr}
+  }
+  @media (max-width:768px){
+    .menu-btn{display:inline-block}
+    nav.main{position:absolute;left:0;right:0;top:70px;background:#fff;border-bottom:1px solid var(--line);box-shadow:var(--shadow);display:none}
+    nav.main.open{display:block}
+    nav.main ul{flex-direction:column;gap:0;padding:8px 0}
+    nav.main a{display:block;padding:13px clamp(16px,4vw,40px);border-bottom:1px solid var(--line)}
+    nav.main a:hover{border-bottom-color:var(--line);background:var(--paper)}
+    .grid-3,.guides,.voices{grid-template-columns:1fr}
+    .foot-grid{grid-template-columns:1fr}
+    .tl-item{grid-template-columns:1fr}
+  }
+  @media (prefers-reduced-motion:reduce){
+    *{transition:none!important;animation:none!important;scroll-behavior:auto!important}
+  }
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+<a class="skip" href="#main">跳转到主要内容</a>
+
+<header class="site">
+  <div class="wrap bar">
+    <div class="logo"><span class="dot" aria-hidden="true"></span>夜屿无人零售</div>
+    <button class="menu-btn" id="menuBtn" aria-expanded="false" aria-controls="mainNav">菜单</button>
+    <nav class="main" id="mainNav" aria-label="主导航">
+      <ul>
+        <li><a href="#intro">入门认知</a></li>
+        <li><a href="#scene">深夜动线</a></li>
+        <li><a href="#guides">体验指南</a></li>
+        <li><a href="#faq">常见疑问</a></li>
+        <li><a href="#voices">女生声音</a></li>
+        <li><a href="#join">互动区</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<main id="main">
+
+  <section class="hero" aria-labelledby="hero-title">
+    <div class="wrap hero-grid">
+      <div>
+        <span class="kicker">Night Retail Notes</span>
+        <h1 id="hero-title">女生进无人售货店，<em>从容比紧张更重要</em></h1>
+        <p>第一次推开无人门店的玻璃门，很多女孩会先站在门口观察几秒。其实无人零售早已把「不被打扰」当作设计前提：明亮的灯、清晰的指引、安静的自助结算，让购买变成一段属于自己的时间。</p>
+        <ul class="hero-tags">
+          <li>24 小时不打烊</li>
+          <li>自助结算</li>
+          <li>隐私友好</li>
+          <li>夜间安全动线</li>
+        </ul>
+        <a class="cta" href="#guides">查看体验指南 →</a>
+      </div>
+      <aside class="hero-art" aria-label="夜间门店状态概览">
+        <div class="row"><span>门店在线率</span><span>99.2%</span></div>
+        <div class="bar-mini" aria-hidden="true"><i style="width:99.2%"></i></div>
+        <div class="row"><span>平均入场到离店</span><span>6 分 40 秒</span></div>
+        <div class="row"><span>自助结算成功率</span><span>98.6%</span></div>
+        <div class="row"><span>夜间照明照度</span><span>320 lx</span></div>
+        <div class="row"><span>隐私遮挡区</span><span>已启用</span></div>
+      </aside>
+    </div>
+  </section>
+
+  <section id="intro" aria-labelledby="intro-title">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="kicker">First Impression</span>
+        <h2 id="intro-title">第一次走进无人售货店，先弄懂这三件事</h2>
+        <p class="lead">无人门店并不是「没有人的便利店」，它更像一个安静的小型零售空间。理解它的空间逻辑、结算方式和边界感，女生进无人售货店时就会自然放松下来。</p>
+      </div>
+      <div class="grid-3">
+        <article class="card">
+          <span class="num" aria-hidden="true">01</span>
+          <h3>进门不需要「报备」</h3>
+          <p>扫码或刷脸进门的流程通常只需要几秒。门禁只校验入场资格，不会播报姓名，也无需与人交流。女生进无人售货店时不必担心被注视，进门后可以按自己的节奏先环顾一圈。</p>
+        </article>
+        <article class="card">
+          <span class="num" aria-hidden="true">02</span>
+          <h3>商品说明就是最好的导购</h3>
+          <p>货架上的标签通常写清了规格、成分与价格。无人零售把「问」变成「读」：看标签、比价、再决定。对不善开口的女生来说，这种购物方式反而更轻松，也更适合慢慢挑选。</p>
+        </article>
+        <article class="card">
+          <span class="num" aria-hidden="true">03</span>
+          <h3>结算是最后一步，不是压力</h3>
+          <p>自助结算区一般配有语音提示和屏幕指引，扫码后确认商品即可完成支付。若遇到识别问题，屏幕上的客服按钮会直接接通远程支持，不需要向身边的人求助，隐私感更强。</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section id="scene" aria-labelledby="scene-title">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="kicker">Night Route</span>
+        <h2 id="scene-title">从街口到出门：一条完整的夜间购物动线</h2>
+        <p class="lead">我们把女生进无人售货店的过程拆成五个时间点。每一段都有可预期的细节，提前了解，脚步就会稳很多。</p>
+      </div>
+      <ol class="timeline">
+        <li class="tl-item">
+          <span class="tl-time">21:40 · 街口</span>
+          <div>
+            <h3>选择明亮的那一侧</h3>
+            <p>出发前查看门店灯光与周边路况，优先走有路灯、有监控的主路。夜屿门店的玻璃门面会持续亮灯，从远处即可确认是否营业，避免走到门口才发现闭店。</p>
+          </div>
+        </li>
+        <li class="tl-item">
+          <span class="tl-time">21:46 · 门口</span>
+          <div>
+            <h3>门禁处的三秒停留</h3>
+            <p>扫码成功后玻璃门会自动解锁，无需推拉。若门禁提示异常，屏幕会显示原因，例如会员状态或设备重启。站在门口等三秒再进门，是不少女生进无人售货店时养成的习惯。</p>
+          </div>
+        </li>
+        <li class="tl-item">
+          <span class="tl-time">21:49 · 货架区</span>
+          <div>
+            <h3>先看分区，再选商品</h3>
+            <p>门店通常按「饮品—零食—日用—个护」顺序排列，通道宽度足够两人侧身通过。拿取高处商品时留意脚下，货架边角都做过圆角处理，独自购物也安心。</p>
+          </div>
+        </li>
+        <li class="tl-item">
+          <span class="tl-time">21:55 · 结算台</span>
+          <div>
+            <h3>把商品放上识别区就好</h3>
+            <p>结算台会逐件识别商品，屏幕同步显示清单与金额。确认无误后出示付款码即可。若识别多件商品，可以分次放置，避免堆叠影响识别精度，这也是无人零售最实用的小技巧。</p>
+          </div>
+        </li>
+        <li class="tl-item">
+          <span class="tl-time">21:58 · 出门</span>
+          <div>
+            <h3>带好小票，从容离开</h3>
+            <p>出门前确认手机、钥匙与购物袋。电子小票会发送到账户，纸质小票可按需打印。走出门店后沿原路返回或走向人流较多的方向，让夜晚的这段路保持轻松。</p>
+          </div>
+        </li>
+      </ol>
+    </div>
+  </section>
+
+  <section id="guides" aria-labelledby="guides-title">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="kicker">Experience Guides</span>
+        <h2 id="guides-title">按场景挑选你的无人零售体验</h2>
+        <p class="lead">搜索或点击标签，快速找到与自己状态最接近的那一篇。内容围绕女生进无人售货店的真实细节展开。</p>
+      </div>
+
+      <div class="toolbar">
+        <div class="search-box">
+          <label for="searchInput" class="skip">搜索体验指南</label>
+          <input id="searchInput" type="search" placeholder="试试搜索「深夜」「结算」「隐私」" autocomplete="off">
+          <button type="button" id="searchBtn">筛选</button>
+        </div>
+        <ul class="chips" id="chipList" aria-label="标签筛选">
+          <li><button class="chip" data-tag="全部" aria-pressed="true">全部</button></li>
+          <li><button class="chip" data-tag="夜间" aria-pressed="false">夜间</button></li>
+          <li><button class="chip" data-tag="结算" aria-pressed="false">结算</button></li>
+          <li><button class="chip" data-tag="隐私" aria-pressed="false">隐私</button></li>
+          <li><button class="chip" data-tag="选品" aria-pressed="false">选品</button></li>
+        </ul>
+      </div>
+      <p class="result-note" id="resultNote" aria-live="polite">共 6 篇指南，当前显示全部。</p>
+
+      <div class="guides" id="guideGrid">
+        <article class="guide" data-tag="夜间">
+          <img src="https://images.unsplash.com/photo-1556742049-0cfed4f6a45d?auto=format&fit=crop&w=800&q=70" alt="夜间亮灯的无人售货店玻璃门面" loading="lazy">
+          <div class="guide-body">
+            <h3>深夜十点后的门店，灯比想象中亮</h3>
+            <p>夜间门店会提高照明与监控覆盖，玻璃门面保证街面可见性。女生进无人售货店前，可以隔着玻璃观察内部布局，确认通道与结算台位置再进门。</p>
+            <div class="guide-meta"><span class="tag">夜间</span><span>阅读 4 分钟</span></div>
+          </div>
+        </article>
+
+        <article class="guide" data-tag="结算">
+          <img src="https://images.unsplash.com/photo-1556742502-ec7c0e9f34b1?auto=format&fit=crop&w=800&q=70" alt="自助结算台屏幕与扫码支付区域" loading="lazy">
+          <div class="guide-body">
+            <h3>自助结算总失败？三个常见原因</h3>
+            <p>商品堆叠、反光包装、付款码过期，是识别不通过的三大原因。分次放置、擦净条码区域、重新刷新付款码，基本可以解决绝大多数问题。</p>
+            <div class="guide-meta"><span class="tag">结算</span><span>阅读 5 分钟</span></div>
+          </div>
+        </article>
+
+        <article class="guide" data-tag="隐私">
+          <img src="https://images.unsplash.com/photo-1601598851547-4302969d0614?auto=format&fit=crop&w=800&q=70" alt="无人门店内安静的货架通道与隐私遮挡区" loading="lazy">
+          <div class="guide-body">
+            <h3>不想被看见的购买，如何更自在</h3>
+            <p>无人门店的隐私遮挡区与静音结算模式，是为独自购物者准备的设计。女生进无人售货店购买个护用品时，可以选择远离主通道的结算台，减少不必要的目光交集。</p>
+            <div class="guide-meta"><span class="tag">隐私</span><span>阅读 4 分钟</span></div>
+          </div>
+        </article>
+
+        <article class="guide" data-tag="选品">
+          <img src="https://images.unsplash.com/photo-1604719312566-8912e9227c6a?auto=format&fit=crop&w=800&q=70" alt="无人售货店货架上的饮品与零食陈列" loading="lazy">
+          <div class="guide-body">
+            <h3>货架顺序里的小心思</h3>
+            <p>饮品靠外、日用靠里，是多数无人门店的默认逻辑。赶时间可以先取门口冷柜的低糖饮品；想慢慢逛，就沿着内侧通道一路看过去，选品效率会更高。</p>
+            <div class="guide-meta"><span class="tag">选品</span><span>阅读 3 分钟</span></div>
+          </div>
+        </article>
+
+        <article class="guide" data-tag="夜间">
+          <img src="https://images.unsplash.com/photo-1519567241046-7f570eee3ce6?auto=format&fit=crop&w=800&q=70" alt="夜晚街道旁安静的无人零售门店外观" loading="lazy">
+          <div class="guide-body">
+            <h3>回程路线怎么选更安心</h3>
+            <p>离店后优先选择原路返回，避免临时穿过陌生小巷。若门店靠近主路，可以等一班公交或在亮灯店面旁叫车，把购物后的这段路也纳入动线规划。</p>
+            <div class="guide-meta"><span class="tag">夜间</span><span>阅读 4 分钟</span></div>
+          </div>
+        </article>
+
+        <article class="guide" data-tag="结算">
+          <img src="https://images.unsplash.com/photo-1563013544-824ae1b704d3?auto=format&fit=crop&w=800&q=70" alt="手机支付码与自助终端完成无人结算" loading="lazy">
+          <div class="guide-body">
+            <h3>远程客服什么时候该按</h3>
+            <p>设备故障、重复扣款、商品未识别，都可以直接呼叫远程客服。屏幕旁边的按钮无需语音沟通即可发起工单，工作人员会远程处理，整个过程安静且留有记录。</p>
+            <div class="guide-meta"><span class="tag">结算</span><span>阅读 3 分钟</span></div>
+          </div>
+        </article>
+
+        <p class="empty" id="emptyState" hidden>没有找到匹配的指南，换个关键词再试试吧。</p>
+      </div>
+    </div>
+  </section>
+
+  <section id="faq" aria-labelledby="faq-title">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="kicker">FAQ</span>
+        <h2 id="faq-title">关于女生进无人售货店的常见疑问</h2>
+        <p class="lead">把最常被问到的问题整理在这里，点击标题即可展开。</p>
+      </div>
+      <div class="faq">
+        <details class="q">
+          <summary>一个人进去会不会不安全？</summary>
+          <p>无人门店通常配备常亮照明、全覆盖监控与紧急呼叫按钮，部分门店还设有远程值守。进门后可以先确认呼叫按钮与出口位置，再开始选购。若感到不适，随时可以离开，这是最基本的安全边界。</p>
+        </details>
+        <details class="q">
+          <summary>不买东西可以进去看看吗？</summary>
+          <p>可以。无人零售并不要求必须消费，多数门店欢迎顾客进店了解商品。女生进无人售货店时不必有心理负担，看完商品后直接离开即可，门禁会自动放行。</p>
+        </details>
+        <details class="q">
+          <summary>购买记录会被别人看到吗？</summary>
+          <p>购买记录只保存在个人账户中，结算屏幕在完成后会自动清屏。若使用纸质小票，可以在离店前投入回收口。隐私遮挡区与静音结算模式，也为需要安静购物的女生提供了额外选择。</p>
+        </details>
+        <details class="q">
+          <summary>手机没电了还能结算吗？</summary>
+          <p>部分门店支持刷脸支付或现金充值终端，具体以门口标识为准。建议出门前确认电量，或在门店内的充电位补电。若无法完成结算，可呼叫远程客服协助处理，不会影响离店。</p>
+        </details>
+        <details class="q">
+          <summary>遇到其他顾客一直跟着怎么办？</summary>
+          <p>优先走向结算台或门口摄像头覆盖区域，并按下店内紧急呼叫按钮。离店后走向人流较多的主路，必要时联系门店客服或报警。无人零售的门店记录可作为后续处理的依据。</p>
+        </details>
+      </div>
+    </div>
+  </section>
+
+  <section id="voices" aria-labelledby="voices-title">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="kicker">Voices</span>
+        <h2 id="voices-title">她们的无人零售片段</h2>
+        <p class="lead">来自不同城市女生的真实感受，拼出无人售货店在夜晚的另一面。</p>
+      </div>
+      <div class="voices">
+        <article class="voice">
+          <blockquote>「第一次加班到十一点，楼下那间无人店还亮着。我买了一杯热饮站了两分钟，突然觉得城市也没那么冷。」</blockquote>
+          <p class="who">林知夏 <span>杭州 · 设计师</span></p>
+        </article>
+        <article class="voice">
+          <blockquote>「我不太喜欢被问『需要什么』，无人店刚好。标签写得很清楚，自己看完自己决定，挺尊重人的。」</blockquote>
+          <p class="who">周予安 <span>成都 · 研究生</span></p>
+        </article>
+        <article class="voice">
+          <blockquote>「带娃出门最怕排队，自助结算快很多。推车能直接推进通道，货架高度也适合我拿取。」</blockquote>
+          <p class="who">陈澄 <span>南京 · 自由职业</span></p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section id="join" aria-labelledby="join-title">
+    <div class="wrap">
+      <div class="interact">
+        <div>
+          <span class="kicker">Join In</span>
+          <h2 id="join-title">把这篇文章，留给下一个准备进店的她</h2>
+          <p>如果这些细节帮到了你，可以点个赞、收藏，或复制链接分享给朋友。你的每一次互动，都会让更多人看见女生进无人售货店的从容一面。</p>
+          <div class="actions">
+            <button class="btn primary" id="likeBtn" aria-pressed="false">👍 有帮助 <span id="likeCount">328</span></button>
+            <button class="btn" id="favBtn" aria-pressed="false">☆ 收藏</button>
+            <button class="btn" id="copyBtn">复制链接</button>
+            <button class="btn" id="shareBtn">分享提示</button>
+          </div>
+          <p class="feedback" id="feedback" role="status" aria-live="polite"></p>
+        </div>
+        <form class="mini-form" id="joinForm">
+          <label for="nick">你的称呼</label>
+          <input id="nick" type="text" placeholder="例如：小满" required>
+          <label for="citySel">所在城市</label>
+          <select id="citySel">
+            <option>杭州</option>
+            <option>成都</option>
+            <option>南京</option>
+            <option>广州</option>
+            <option>其他城市</option>
+          </select>
+          <button type="submit">提交体验意向</button>
+        </form>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer class="site">
+  <div class="wrap">
+    <div class="foot-grid">
+      <div>
+        <h3>夜屿无人零售</h3>
+        <p>关注女生进无人售货店的真实体验，记录深夜购物动线、隐私保护与自助结算的每一个细节，让无人零售成为更从容的选择。</p>
+      </div>
+      <div>
+        <h3>页面导航</h3>
+        <ul>
+          <li><a href="#intro">入门认知</a></li>
+          <li><a href="#scene">深夜动线</a></li>
+          <li><a href="#guides">体验指南</a></li>
+          <li><a href="#faq">常见疑问</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>关注方向</h3>
+        <ul>
+          <li>无人零售体验观察</li>
+          <li>夜间购物安全动线</li>
+          <li>自助结算使用技巧</li>
+          <li>购物隐私保护建议</li>
+        </ul>
+      </div>
+    </div>
+    <div class="foot-bottom">
+      <span>© 2026 夜屿无人零售 · 女生进无人售货店体验指南</span>
+      <span>内容仅作体验分享，门店服务以实际标识为准</span>
+    </div>
+  </div>
+</footer>
+
+<button id="toTop" aria-label="回到顶部">↑</button>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<script>
+(function(){
+  "use strict";
+
+  /* 移动端导航折叠 */
+  var menuBtn=document.getElementById('menuBtn');
+  var mainNav=document.getElementById('mainNav');
+  menuBtn.addEventListener('click',function(){
+    var open=mainNav.classList.toggle('open');
+    menuBtn.setAttribute('aria-expanded',String(open));
+  });
+  mainNav.addEventListener('click',function(e){
+    if(e.target.tagName==='A' && window.innerWidth<=768){
+      mainNav.classList.remove('open');
+      menuBtn.setAttribute('aria-expanded','false');
+    }
+  });
+
+  /* Toast */
+  var toast=document.getElementById('toast');
+  var toastTimer;
+  function showToast(msg){
+    toast.textContent=msg;
+    toast.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer=setTimeout(function(){toast.classList.remove('show');},2400);
+  }
+
+  /* 指南筛选 + 搜索 */
+  var grid=document.getElementById('guideGrid');
+  var cards=Array.prototype.slice.call(grid.querySelectorAll('.guide'));
+  var note=document.getElementById('resultNote');
+  var empty=document.getElementById('emptyState');
+  var searchInput=document.getElementById('searchInput');
+  var currentTag='全部';
+
+  function applyFilter(){
+    var q=searchInput.value.trim().toLowerCase();
+    var visible=0;
+    cards.forEach(function(card){
+      var tag=card.getAttribute('data-tag')||'';
+      var text=(card.textContent+' '+(card.querySelector('img')?card.querySelector('img').alt:'')).toLowerCase();
+      var tagOk = currentTag==='全部' || tag===currentTag;
+      var searchOk = q==='' || text.indexOf(q)>-1;
+      var show = tagOk && searchOk;
+      card.style.display = show?'flex':'none';
+      if(show) visible++;
+    });
+    empty.hidden = visible>0;
+    note.textContent = '共 '+cards.length+' 篇指南，当前显示 '+visible+' 篇'+(currentTag!=='全部'?' · 标签：'+currentTag:'')+(q?' · 搜索：'+searchInput.value.trim():'');
+  }
+
+  document.getElementById('chipList').addEventListener('click',function(e){
+    var btn=e.target.closest('.chip');
+    if(!btn) return;
+    currentTag=btn.getAttribute('data-tag');
+    Array.prototype.forEach.call(this.querySelectorAll('.chip'),function(c){
+      c.setAttribute('aria-pressed',String(c===btn));
+    });
+    applyFilter();
+  });
+
+  document.getElementById('searchBtn').addEventListener('click',applyFilter);
+  searchInput.addEventListener('input',applyFilter);
+  searchInput.addEventListener('keydown',function(e){
+    if(e.key==='Enter'){e.preventDefault();applyFilter();}
+  });
+
+  /* 点赞状态 */
+  var likeBtn=document.getElementById('likeBtn');
+  var likeCount=document.getElementById('likeCount');
+  var baseLike=328;
+  likeBtn.addEventListener('click',function(){
+    var on=likeBtn.getAttribute('aria-pressed')==='true';
+    likeBtn.setAttribute('aria-pressed',String(!on));
+    baseLike += on?-1:1;
+    likeCount.textContent=baseLike;
+    likeBtn.childNodes[0].nodeValue = on?'👍 有帮助 ':'👍 已赞 ';
+    showToast(on?'已取消点赞':'感谢你的点赞');
+  });
+
+  /* 收藏状态 */
+  var favBtn=document.getElementById('favBtn');
+  favBtn.addEventListener('click',function(){
+    var on=favBtn.getAttribute('aria-pressed')==='true';
+    favBtn.setAttribute('aria-pressed',String(!on));
+    favBtn.textContent = on?'☆ 收藏':'★ 已收藏';
+    showToast(on?'已取消收藏':'已收藏到你的清单');
+  });
+
+  /* 复制链接 */
+  var copyBtn=document.getElementById('copyBtn');
+  copyBtn.addEventListener('click',function(){
+    var url=window.location.href;
+    function done(){showToast('链接已复制，可以分享给朋友了');}
+    function fallback(){
+      var ta=document.createElement('textarea');
+      ta.value=url;ta.setAttribute('readonly','');
+      ta.style.position='absolute';ta.style.left='-9999px';
+      document.body.appendChild(ta);ta.select();
+      try{document.execCommand('copy');done();}catch(err){showToast('复制失败，请手动复制地址栏链接');}
+      document.body.removeChild(ta);
+    }
+    if(navigator.clipboard && navigator.clipboard.writeText){
+      navigator.clipboard.writeText(url).then(done).catch(fallback);
+    }else{fallback();}
+  });
+
+  /* 分享提示 */
+  document.getElementById('shareBtn').addEventListener('click',function(){
+    var url=window.location.href;
+    if(navigator.share){
+      navigator.share({title:'女生进无人售货店体验指南',text:'深夜购物动线与自助结算细节',url:url}).catch(function(){});
+    }else{
+      showToast('可分享至微信、微博或复制链接发送');
+    }
+  });
+
+  /* 体验意向表单 */
+  var form=document.getElementById('joinForm');
+  form.addEventListener('submit',function(e){
+    e.preventDefault();
+    var nick=document.getElementById('nick').value.trim();
+    var city=document.getElementById('citySel').value;
+    if(!nick){showToast('请先填写你的称呼');return;}
+    showToast('已记录：'+nick+' · '+city+'，感谢你的参与');
+    form.reset();
+  });
+
+  /* 回到顶部 */
+  var toTop=document.getElementById('toTop');
+  window.addEventListener('scroll',function(){
+    if(window.scrollY>600){toTop.classList.add('show');}else{toTop.classList.remove('show');}
+  },{passive:true});
+  toTop.addEventListener('click',function(){
+    window.scrollTo({top:0,behavior:'smooth'});
+  });
+
+  /* 初始化 */
+  applyFilter();
+})();
+</script>
+</body>
+</html>
